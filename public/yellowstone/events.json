@@ -552,8 +552,12 @@
     "details": {
       "Url": "https://ebikerentalsjacksonhole.com/",
       "Booking # 1": "352465970",
-      "Booking # 2": "352465973"
-    }
+      "Booking # 2": "352465973",
+      "Company": "Door 2 Door E-Bike Rentals LLC",
+      "Phone": "(307) 264-2648",
+      "Email": "door2doorebikerentals@gmail.com"
+    },
+    "coordinates": [43.4775, -110.7643]
   },
   {
     "id": 39,
