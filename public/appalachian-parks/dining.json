@@ -1,0 +1,267 @@
+[
+  {
+    "id": "ap-dining-d1-lunch",
+    "type": "dining",
+    "title": "Lunch — Quad Cities Quick Stop",
+    "dayNumber": 1,
+    "startTime": "11:00",
+    "duration": 0.5,
+    "location": "Davenport / Moline (off I-80)",
+    "address": "E 53rd St, Davenport, IA 52807",
+    "coordinates": [41.5746, -90.5280],
+    "description": "Easy highway lunch & gas break right off I-80 (~2.75 hrs from Des Moines) — Culver's, Chick-fil-A, or Portillo's in Davenport.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Fast Casual",
+      "Tip": "Top off gas before crossing into Illinois/Chicago tolls"
+    }
+  },
+  {
+    "id": "ap-dining-d1-dinner",
+    "type": "dining",
+    "title": "Dinner — Octave Grill",
+    "dayNumber": 1,
+    "startTime": "18:30",
+    "duration": 1.25,
+    "location": "Octave Grill",
+    "address": "105 S Calumet Rd, Chesterton, IN 46304",
+    "coordinates": [41.6085, -87.0642],
+    "description": "Beloved downtown Chesterton gourmet burger joint with creative locally-sourced patties, hand-cut fries, and killer milkshakes — super casual and right near the hotel.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Gourmet Burgers & Fries",
+      "Backup": "The Rolling Stonebaker (54 Lafayette St, Valparaiso) for wood-fired pizza"
+    }
+  },
+  {
+    "id": "ap-dining-d2-lunch",
+    "type": "dining",
+    "title": "Lunch — Highway Picnic / Toledo Area Stop",
+    "dayNumber": 2,
+    "startTime": "12:15",
+    "duration": 0.5,
+    "location": "Ohio Turnpike Travel Plaza (near Toledo)",
+    "address": "I-80 / I-90 Ohio Turnpike, OH",
+    "coordinates": [41.5764, -83.5715],
+    "description": "Easy Ohio Turnpike service plaza stop halfway between Indiana Dunes and Streetsboro so you don't burn extra detour time.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Quick Stop / Packed Cooler Sandwiches"
+    }
+  },
+  {
+    "id": "ap-dining-d2-dinner",
+    "type": "dining",
+    "title": "Dinner — Streetsboro Casual Dinner",
+    "dayNumber": 2,
+    "startTime": "18:00",
+    "duration": 1.25,
+    "location": "Streetsboro, OH (Route 14)",
+    "address": "9350 OH-14, Streetsboro, OH 44241",
+    "coordinates": [41.2392, -81.3458],
+    "description": "Plenty of quick family-friendly spots right by the hotel (e.g., Chubz Tavern, Mexican grill, or pizza takeout to eat by the pool). If you do the optional Cuyahoga Valley hike, grab wood-fired pizza or burgers in Peninsula village afterward!",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Casual / American"
+    }
+  },
+  {
+    "id": "ap-dining-d3-lunch",
+    "type": "dining",
+    "title": "Lunch — Front Royal Main Street",
+    "dayNumber": 3,
+    "startTime": "12:45",
+    "duration": 0.75,
+    "location": "Downtown Front Royal, VA",
+    "address": "Main St, Front Royal, VA 22630",
+    "coordinates": [38.9182, -78.1944],
+    "description": "Grab sandwiches, tacos, or classic burgers right before heading into Shenandoah's North Entrance.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Casual / Deli"
+    }
+  },
+  {
+    "id": "ap-dining-d3-dinner",
+    "type": "dining",
+    "title": "Dinner — Chop House Bistro",
+    "dayNumber": 3,
+    "startTime": "18:15",
+    "duration": 1.5,
+    "location": "Chop House Bistro",
+    "address": "132 E Main St, Luray, VA 22835",
+    "coordinates": [38.6650, -78.4581],
+    "description": "One of Luray's highest-rated dinners featuring local Shenandoah Valley meats, comfort classics, and solid kid/teen-friendly options. Casual backup: West Main Market (123 W Main St) or Hawksbill Brewing + food truck.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "American Bistro / Farm-to-Table",
+      "Reservation": "Recommended"
+    }
+  },
+  {
+    "id": "ap-dining-d4-lunch",
+    "type": "dining",
+    "title": "🧺 Picnic Lunch — Big Meadows Picnic Area",
+    "dayNumber": 4,
+    "startTime": "12:00",
+    "duration": 0.75,
+    "location": "Big Meadows Picnic Grounds (Milepost 51.2)",
+    "address": "Skyline Dr Milepost 51.2, Stanley, VA 22851",
+    "coordinates": [38.5198, -78.4368],
+    "description": "Eat packed sandwiches under the shade trees between Dark Hollow Falls and Bearfence Mountain — zero driving detour, and grab blackberry ice cream afterward at the Wayside!",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Packed Picnic (or Big Meadows Wayside grill)"
+    }
+  },
+  {
+    "id": "ap-dining-d4-dinner",
+    "type": "dining",
+    "title": "Dinner — West Main Market & Beer Garden",
+    "dayNumber": 4,
+    "startTime": "18:15",
+    "duration": 1.25,
+    "location": "West Main Market",
+    "address": "123 W Main St, Luray, VA 22835",
+    "coordinates": [38.6651, -78.4610],
+    "description": "Lively downtown Luray favorite with loaded pressed paninis (try the Cuban Pork or Asiago Chicken!), sides, local drafts, and a shaded covered patio. Grab ice cream at Main Street Flavors right down the block!",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Artisan Deli & Patio",
+      "Tip": "Walk down to Main Street Flavors afterward for dessert"
+    }
+  },
+  {
+    "id": "ap-dining-d5-lunch",
+    "type": "dining",
+    "title": "Lunch — Secret Sandwich Society",
+    "dayNumber": 5,
+    "startTime": "13:30",
+    "duration": 1.0,
+    "location": "Secret Sandwich Society",
+    "address": "103 Keller Ave, Fayetteville, WV 25840",
+    "coordinates": [38.0537, -81.1046],
+    "description": "Iconic Fayetteville gastropub serving towering presidential-themed sandwiches, burgers, and pimento cheese fries — teens LOVE this place!",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Sandwiches, Burgers & Fries",
+      "Tip": "Can have a wait at peak lunch — arrive slightly off-peak around 1:30 PM"
+    }
+  },
+  {
+    "id": "ap-dining-d5-dinner",
+    "type": "dining",
+    "title": "Dinner — Pies & Pints",
+    "dayNumber": 5,
+    "startTime": "18:00",
+    "duration": 1.5,
+    "location": "Pies & Pints Fayetteville",
+    "address": "219 W Maple Ave, Fayetteville, WV 25840",
+    "coordinates": [38.0545, -81.1059],
+    "description": "The original Pies & Pints! Stone-hearth artisan pizzas (the famous Grape & Gorgonzola, Chicken Gouda, or classic pepperoni), giant salads, wings, and craft beer — a post-hike staple in Fayetteville.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Artisan Pizza & Craft Beer",
+      "Tip": "No reservations — put your name in early or grab patio seats"
+    }
+  },
+  {
+    "id": "ap-dining-d6-lunch",
+    "type": "dining",
+    "title": "Riverside Rafting Lunch (Included with Full-Day Trip)",
+    "dayNumber": 6,
+    "startTime": "12:00",
+    "duration": 0.75,
+    "location": "New River Gorge Beach",
+    "address": "New River Gorge, WV",
+    "coordinates": [38.0200, -81.0780],
+    "description": "Most full-day Lower New River trips pull onto a scenic riverside beach midway through the gorge for a guide-prepped deli sandwich/grilled lunch!",
+    "details": {
+      "Meal": "Lunch",
+      "Included": "Verify lunch inclusion with your rafting outfitter"
+    }
+  },
+  {
+    "id": "ap-dining-d6-dinner",
+    "type": "dining",
+    "title": "Dinner — Smokey's on the Gorge (or Takeout Pizza)",
+    "dayNumber": 6,
+    "startTime": "18:00",
+    "duration": 1.5,
+    "location": "Adventures on the Gorge, Lansing, WV",
+    "address": "219 Chestnutburg Rd, Lansing, WV 25862",
+    "coordinates": [38.0695, -81.0920],
+    "description": "Open-air timber-frame deck literally overlooking the New River Gorge rim — burgers, BBQ, sandwiches, and unbeatable sunset canyon views after a huge rafting day!",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "BBQ, Burgers & American",
+      "Known For": "Rim-top views of the gorge"
+    }
+  },
+  {
+    "id": "ap-dining-d7-lunch",
+    "type": "dining",
+    "title": "Lunch — Cathedral Cafe",
+    "dayNumber": 7,
+    "startTime": "11:45",
+    "duration": 1.0,
+    "location": "Cathedral Cafe",
+    "address": "134 S Court St, Fayetteville, WV 25840",
+    "coordinates": [38.0531, -81.1045],
+    "description": "Super cool Fayetteville staple housed inside a converted turn-of-the-century church with stained-glass windows! Great all-day breakfast, hearty sandwiches, smoothies, and coffee between Bridge Walk and Endless Wall.",
+    "details": {
+      "Meal": "Lunch / Brunch",
+      "Cuisine": "Cafe, Sandwiches & All-Day Breakfast"
+    }
+  },
+  {
+    "id": "ap-dining-d7-dinner",
+    "type": "dining",
+    "title": "Dinner — Free Night / Fayetteville Favorite Repeat",
+    "dayNumber": 7,
+    "startTime": "18:15",
+    "duration": 1.25,
+    "location": "Downtown Fayetteville, WV",
+    "address": "W Maple Ave, Fayetteville, WV 25840",
+    "coordinates": [38.0545, -81.1059],
+    "description": "Hit your favorite Fayetteville spot a second time (Pies & Pints or Secret Sandwich Society) — or grab tacos and local ice cream on your final evening in West Virginia.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "American / Local"
+    }
+  },
+  {
+    "id": "ap-dining-d8-dinner",
+    "type": "dining",
+    "title": "Dinner — Bru Burger Bar (or Drury Kickback)",
+    "dayNumber": 8,
+    "startTime": "18:15",
+    "duration": 1.25,
+    "location": "Bru Burger Bar — Keystone",
+    "address": "8711 River Crossing Blvd, Indianapolis, IN 46240",
+    "coordinates": [39.9145, -86.1066],
+    "description": "Only ~10 min from the Drury Plaza Hotel! Creative craft burgers, loaded fries, and shakes. Easy zero-drive backup: the hotel's complimentary 5:30 PM Kickback buffet!",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Craft Burgers & American",
+      "Note": "Downtown Mass Ave location (410 Massachusetts Ave) also great if you want to stroll downtown Indy"
+    }
+  },
+  {
+    "id": "ap-dining-d9-lunch",
+    "type": "dining",
+    "title": "Lunch — Quad Cities Stop",
+    "dayNumber": 9,
+    "startTime": "11:15",
+    "duration": 0.75,
+    "location": "Quad Cities (Moline / Davenport)",
+    "address": "4001 44th Ave, Moline, IL 61265",
+    "coordinates": [41.4648, -90.5112],
+    "description": "Easy final road-trip lunch in Central Time (~2.75 hrs from Des Moines) — Portillo's, Panera, or Whitey's Ice Cream treat before the final stretch home!",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Fast Casual",
+      "Bonus Treat": "Whitey's Ice Cream — a classic Quad Cities tradition!"
+    }
+  }
+]

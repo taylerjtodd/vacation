@@ -1,0 +1,658 @@
+[
+  {
+    "id": "ap-d1-1",
+    "type": "driving",
+    "title": "Drive — Des Moines to Indiana Dunes",
+    "dayNumber": 1,
+    "startTime": "08:00",
+    "duration": 5.75,
+    "location": "Porter / Chesterton, IN",
+    "address": "1215 N State Rd 49, Porter, IN 46304",
+    "coordinates": [41.6334, -87.0537],
+    "description": "Head east on I-80 (~360 mi). Both Des Moines and Northwest Indiana are in Central Time, so no time zone loss today! Watch for heavy traffic approaching I-80/I-94 around south Chicago.",
+    "details": {
+      "Distance": "~360 miles",
+      "Time Zone": "Central Time (CT) all day",
+      "Route": "I-80 E → I-94 E"
+    }
+  },
+  {
+    "id": "ap-d1-2",
+    "type": "activity",
+    "title": "Indiana Dunes Visitor Center & Supply Stop",
+    "dayNumber": 1,
+    "duration": 1.0,
+    "location": "Indiana Dunes Visitor Center",
+    "address": "1215 N State Rd 49, Porter, IN 46304",
+    "coordinates": [41.6334, -87.0537],
+    "description": "Quickly grab road-trip cooler snacks/drinks in Chesterton, then stop at the visitor center for park maps, beach conditions, Junior Ranger booklets, and the short orientation film.",
+    "details": {
+      "Entrance Fee": "Covered by America the Beautiful Pass (or $25/vehicle for 7 days)",
+      "Tip": "Ask rangers for current Lake Michigan rip-current flags before swimming"
+    }
+  },
+  {
+    "id": "ap-d1-3",
+    "type": "activity",
+    "title": "West Beach — Dune Succession Trail & Lake Michigan Swim",
+    "dayNumber": 1,
+    "priority": 1,
+    "startTime": "15:15",
+    "duration": 2.75,
+    "location": "West Beach, Indiana Dunes National Park",
+    "address": "376 N County Line Rd, Gary, IN 46403",
+    "coordinates": [41.6229, -87.2077],
+    "description": "Hike the fun Dune Succession Trail loop (0.9 mi with wooden boardwalks and steep stair climbs over shifting sand dunes), then cool off swimming in Lake Michigan — July water is finally warm (~70–75°F) and on clear days you can see the Chicago skyline across the water!",
+    "details": {
+      "Distance": "0.9 miles (Dune Succession Trail)",
+      "Difficulty": "Moderate (sand & stairs)",
+      "Best For": "Swimming, sunset photos & skyline views",
+      "Tip": "Bring flip-flops/water shoes — sand gets hot in July"
+    }
+  },
+  {
+    "id": "ap-d1-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Mount Baldy Summit (Ranger-Guided Only)",
+    "dayNumber": 1,
+    "duration": 1.5,
+    "location": "Mount Baldy, Michigan City, IN",
+    "address": "1001 E US-12, Michigan City, IN 46360",
+    "coordinates": [41.7092, -86.9325],
+    "description": "A massive 126-foot 'wandering' sand dune right on the shoreline. The dune itself is restricted to ranger-led tours only due to rare sinkholes, though the beach trail below is open to everyone.",
+    "details": {
+      "Access": "Ranger-guided tour required for summit",
+      "Tip": "Reserve a spot through the visitor center if interested"
+    }
+  },
+  {
+    "id": "ap-d2-1",
+    "type": "activity",
+    "title": "The 3 Dune Challenge — Indiana Dunes State Park",
+    "dayNumber": 2,
+    "priority": 1,
+    "startTime": "08:00",
+    "duration": 1.75,
+    "location": "Indiana Dunes State Park Nature Center",
+    "address": "1600 N 25 E, Chesterton, IN 46304",
+    "coordinates": [41.6595, -87.0505],
+    "description": "Climb the three tallest dunes at neighboring Indiana Dunes State Park (Mt. Jackson, Mt. Holden, and Mt. Tom — 552 vertical ft in just 1.5 mi!). Kids love earning the free '3 Dune Challenge' sticker at the Nature Center afterward. Beat the July heat by starting right at 8 AM.",
+    "details": {
+      "Distance": "1.5 miles",
+      "Elevation Gain": "552 feet (steep sand climbs)",
+      "Difficulty": "Moderate–Strenuous (great workout!)",
+      "Entrance Fee": "Indiana State Park fee ($7 in-state / $12 out-of-state — NOT covered by NPS pass)"
+    }
+  },
+  {
+    "id": "ap-d2-2",
+    "type": "driving",
+    "title": "Drive — Indiana Dunes to Streetsboro, OH",
+    "dayNumber": 2,
+    "startTime": "10:15",
+    "duration": 4.75,
+    "location": "Streetsboro, OH",
+    "address": "800 Mondial Pkwy, Streetsboro, OH 44241",
+    "coordinates": [41.2452, -81.3666],
+    "description": "Cruise east on I-80/I-90 (Indiana Toll Road & Ohio Turnpike, ~310 mi). NOTE: You cross from Central Time to Eastern Time (lose 1 hour on the clock), so departing at 10:15 AM CT puts you in Streetsboro around 4:00 PM ET — right in time for check-in or an optional quick stop in Cuyahoga Valley!",
+    "details": {
+      "Distance": "~310 miles",
+      "Time Zone": "CT → ET (lose 1 hour)",
+      "Tolls": "Yes (Indiana Toll Road & Ohio Turnpike — E-ZPass recommended)"
+    }
+  },
+  {
+    "id": "ap-d2-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Optional Cuyahoga Stop: Brandywine Falls",
+    "dayNumber": 2,
+    "duration": 0.75,
+    "location": "Brandywine Falls, Cuyahoga Valley NP",
+    "address": "8176 Brandywine Rd, Sagamore Hills, OH 44067",
+    "coordinates": [41.2775, -81.5387],
+    "description": "We trimmed Cuyahoga Valley as a full park day because it's generally the least thrilling of the four parks for teens/tweens — but since you stay just 15–20 minutes away in Streetsboro, this easy 65-ft waterfall boardwalk makes a great quick bonus stop and park passport stamp!",
+    "details": {
+      "Distance": "0.5 miles (boardwalk) or 1.5 mi gorge loop",
+      "Difficulty": "Easy",
+      "Entrance Fee": "Free"
+    }
+  },
+  {
+    "id": "ap-d2-alt-2",
+    "skip": true,
+    "type": "activity",
+    "title": "Optional Cuyahoga Stop: The Ledges Trail",
+    "dayNumber": 2,
+    "duration": 1.5,
+    "location": "Ledges Trailhead, Cuyahoga Valley NP",
+    "address": "701 Truxell Rd, Peninsula, OH 44264",
+    "coordinates": [41.2196, -81.5144],
+    "description": "Hands-down the coolest hike for Tucker & Abram in Cuyahoga Valley: a mossy, shaded 1.8-mile loop weaving beneath towering Sharon conglomerate cliffs, rock overhangs, and narrow squeezes like 'Ice Box Cave,' ending at a wide sunset overlook.",
+    "details": {
+      "Distance": "1.8 miles",
+      "Difficulty": "Easy–Moderate",
+      "Tip": "Just 15 min from the Streetsboro hotel — great late-afternoon leg stretcher"
+    }
+  },
+  {
+    "id": "ap-d2-alt-3",
+    "skip": true,
+    "type": "activity",
+    "title": "Optional Cuyahoga Stop: Beaver Marsh & Towpath Trail",
+    "dayNumber": 2,
+    "duration": 1.0,
+    "location": "Boston Mill Visitor Center, Peninsula, OH",
+    "address": "6947 Riverview Rd, Peninsula, OH 44264",
+    "coordinates": [41.2614, -81.5608],
+    "description": "Grab a park map at Boston Mill Visitor Center and walk a flat stretch of the Ohio & Erie Canal Towpath Trail toward Beaver Marsh — prime dusk spot for beavers, great blue herons, and turtles.",
+    "details": {
+      "Distance": "1.0–2.0 miles (flat gravel/boardwalk)",
+      "Difficulty": "Easy"
+    }
+  },
+  {
+    "id": "ap-d3-1",
+    "type": "driving",
+    "title": "Drive — Streetsboro, OH to Front Royal, VA",
+    "dayNumber": 3,
+    "startTime": "08:00",
+    "duration": 5.0,
+    "location": "Front Royal, VA (Shenandoah North Entrance)",
+    "address": "21073 Skyline Dr, Front Royal, VA 22630",
+    "coordinates": [38.8935, -78.1945],
+    "description": "Drive southeast through Pittsburgh, western Maryland, and the northern tip of West Virginia (~315 mi, all Eastern Time). Scenic rolling mountain grades once you hit I-68 E!",
+    "details": {
+      "Distance": "~315 miles",
+      "Time Zone": "Eastern Time (ET)",
+      "Tolls": "Yes (PA Turnpike stretch — E-ZPass saves time & money)"
+    }
+  },
+  {
+    "id": "ap-d3-2",
+    "type": "activity",
+    "title": "Dickey Ridge Visitor Center & Park Entry",
+    "dayNumber": 3,
+    "startTime": "13:30",
+    "duration": 0.75,
+    "location": "Dickey Ridge Visitor Center (Milepost 4.6)",
+    "address": "Skyline Dr Milepost 4.6, Front Royal, VA 22630",
+    "coordinates": [38.8768, -78.1984],
+    "description": "Welcome to Shenandoah National Park! Pick up trail maps, Junior Ranger booklets, and check current wildlife alerts and sunset times before cruising south along Skyline Drive.",
+    "details": {
+      "Entrance Fee": "Covered by America the Beautiful Pass (or $30/vehicle for 7 days)",
+      "Speed Limit": "35 mph on Skyline Drive (watch for deer & bears!)"
+    }
+  },
+  {
+    "id": "ap-d3-3",
+    "type": "driving",
+    "title": "Skyline Drive North — Overlooks to Thornton Gap",
+    "dayNumber": 3,
+    "duration": 1.25,
+    "location": "Thornton Gap Entrance (Milepost 31.5)",
+    "address": "31339 Skyline Dr, Luray, VA 22835",
+    "coordinates": [38.6604, -78.3219],
+    "description": "A gorgeous 27-mile crest-of-the-Blue-Ridge cruise south to US-211, stopping at Signal Knob, Compton Gap, and Hogback Overlooks on the way down into Luray.",
+    "details": {
+      "Distance": "27 miles (35 mph limit + overlook stops)",
+      "Tip": "Keep eyes peeled for wild turkeys, deer, and black bears near dusk"
+    }
+  },
+  {
+    "id": "ap-d3-4",
+    "type": "activity",
+    "title": "Luray Caverns",
+    "dayNumber": 3,
+    "priority": 1,
+    "startTime": "15:45",
+    "duration": 2.0,
+    "location": "Luray Caverns",
+    "address": "101 Cave Hill Rd, Luray, VA 22835",
+    "coordinates": [38.6644, -78.4842],
+    "description": "The largest caverns in the eastern U.S. — towering 10-story limestone chambers, mirror-still Dream Lake reflections, and the Great Stalacpipe Organ that literally plays music on the cave formations! Stays a crisp 54°F inside, making it the ultimate escape from July afternoon heat. Ticket also includes the Car & Carriage Caravan Museum.",
+    "details": {
+      "Cave Temp": "54°F year-round (bring a light hoodie!)",
+      "Walk": "1.25 miles paved loop",
+      "Tickets": "Self-guided — buy online or at gate (open daily until 6–7 PM in July)"
+    }
+  },
+  {
+    "id": "ap-d4-1",
+    "type": "driving",
+    "title": "Drive — Luray up Skyline Drive to Hawksbill Gap",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "duration": 0.5,
+    "location": "Hawksbill Gap Parking (Milepost 45.5)",
+    "address": "Skyline Dr Milepost 45.5, Luray, VA 22835",
+    "coordinates": [38.5597, -78.3879],
+    "description": "Climb US-211 back up to Thornton Gap and drive 14 scenic miles south on Skyline Drive into Shenandoah's high-elevation Central District."
+  },
+  {
+    "id": "ap-d4-2",
+    "type": "activity",
+    "title": "Hawksbill Summit Trail",
+    "dayNumber": 4,
+    "priority": 1,
+    "duration": 1.5,
+    "location": "Hawksbill Summit (Milepost 45.5)",
+    "address": "Skyline Dr Milepost 45.5, Luray, VA 22835",
+    "coordinates": [38.5597, -78.3879],
+    "description": "Bag the highest peak in Shenandoah National Park (4,050 ft)! Hike the steeper Lower Hawksbill Trail up (0.85 mi) or do the scenic 2.1-mile loop for panoramic stone-shelter views of the Shenandoah Valley and Blue Ridge peaks.",
+    "details": {
+      "Distance": "1.7–2.1 miles",
+      "Elevation Gain": "~690 feet",
+      "Difficulty": "Moderate",
+      "Elevation": "4,050 ft (park high point)"
+    }
+  },
+  {
+    "id": "ap-d4-3",
+    "type": "activity",
+    "title": "Dark Hollow Falls Trail",
+    "dayNumber": 4,
+    "priority": 1,
+    "startTime": "10:30",
+    "duration": 1.25,
+    "location": "Dark Hollow Falls Trailhead (Milepost 50.7)",
+    "address": "Skyline Dr Milepost 50.7, Stanley, VA 22851",
+    "coordinates": [38.5262, -78.4265],
+    "description": "Shenandoah's most iconic waterfall hike — a shaded downhill trail following tumbling cascades to a 70-foot waterfall. Just remember what goes down must climb back up (440 ft)! Starting before 11 AM beats both the parking crunch and peak humidity.",
+    "details": {
+      "Distance": "1.4 miles round-trip",
+      "Elevation Gain": "440 feet (steep return climb)",
+      "Difficulty": "Moderate",
+      "Tip": "Rocks near the falls are slick — wear grippy trail shoes"
+    }
+  },
+  {
+    "id": "ap-d4-4",
+    "type": "activity",
+    "title": "Bearfence Mountain Rock Scramble",
+    "dayNumber": 4,
+    "priority": 1,
+    "startTime": "13:15",
+    "duration": 1.25,
+    "location": "Bearfence Mountain Trailhead (Milepost 56.4)",
+    "address": "Skyline Dr Milepost 56.4, Elkton, VA 22827",
+    "coordinates": [38.4586, -78.4638],
+    "description": "Easily the #1 Shenandoah hike for teens and tweens! A short, thrilling hands-on rock scramble climbing basalt ledges to the park's only true 360-degree summit view. There is also an easy bypass trail to a viewpoint if anyone wants to skip the scramble.",
+    "details": {
+      "Distance": "1.1 miles loop",
+      "Elevation Gain": "310 feet",
+      "Difficulty": "Moderate (hands-on scrambling!)",
+      "Shoe Recommendation": "Closed-toe sneakers/hiking shoes with good grip"
+    }
+  },
+  {
+    "id": "ap-d4-5",
+    "type": "activity",
+    "title": "Byrd Visitor Center & Big Meadows Wildlife Spotting",
+    "dayNumber": 4,
+    "startTime": "15:00",
+    "duration": 2.5,
+    "location": "Harry F. Byrd Sr. Visitor Center (Milepost 51)",
+    "address": "Skyline Dr Milepost 51.0, Stanley, VA 22851",
+    "coordinates": [38.5240, -78.4368],
+    "description": "Cool off inside the museum exhibits, grab a blackberry milkshake at Big Meadows Wayside, and stroll the wide-open meadow edges toward early evening — this is Shenandoah's premier spot for white-tailed deer and black bears!",
+    "details": {
+      "Wildlife Rule": "Stay at least 75 yards from black bears — bring binoculars",
+      "Treat": "Famous Shenandoah blackberry ice cream/milkshakes at Big Meadows Wayside"
+    }
+  },
+  {
+    "id": "ap-d4-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Stony Man Trail (Easier Summit Swap)",
+    "dayNumber": 4,
+    "duration": 1.0,
+    "location": "Stony Man Parking (Milepost 41.7)",
+    "address": "Skyline Dr Milepost 41.7, Luray, VA 22835",
+    "coordinates": [38.5974, -78.3746],
+    "description": "A gentler alternative to Hawksbill Summit — 1.6 miles round-trip with only 340 ft of climbing, delivering massive western views over the Shenandoah Valley.",
+    "details": {
+      "Distance": "1.6 miles",
+      "Difficulty": "Easy–Moderate"
+    }
+  },
+  {
+    "id": "ap-d4-alt-2",
+    "skip": true,
+    "type": "activity",
+    "title": "Old Rag Mountain Loop (Epic Full-Day Challenge)",
+    "dayNumber": 4,
+    "duration": 6.5,
+    "location": "Old Rag Boundary Trailhead, Syria, VA",
+    "address": "2691 Nethers Rd, Syria, VA 22743",
+    "coordinates": [38.5720, -78.2886],
+    "description": "The East Coast's most famous granite rock scramble (9.4 mi, 2,400+ ft gain). Legendary fun for adventurous teens, but it consumes an entire day and requires an advance day-use ticket on Recreation.gov.",
+    "details": {
+      "Distance": "9.4 miles loop",
+      "Difficulty": "Strenuous",
+      "Permit Required": "Yes — Recreation.gov Old Rag Day-Use Ticket"
+    }
+  },
+  {
+    "id": "ap-d4-alt-3",
+    "skip": true,
+    "type": "activity",
+    "title": "Shenandoah River Tubing",
+    "dayNumber": 4,
+    "duration": 2.5,
+    "location": "Shenandoah River Outfitters, Luray, VA",
+    "address": "6502 S Page Valley Rd, Luray, VA 22835",
+    "coordinates": [38.7586, -78.4126],
+    "description": "A laid-back afternoon float on the South Fork of the Shenandoah River — great hot-weather swap if the crew wants a lighter hiking day."
+  },
+  {
+    "id": "ap-d5-1",
+    "type": "driving",
+    "title": "Drive — Luray, VA to Fayetteville, WV (New River Gorge)",
+    "dayNumber": 5,
+    "startTime": "08:00",
+    "duration": 3.75,
+    "location": "Fayetteville / Lansing, WV",
+    "address": "162 Visitor Center Rd, Lansing, WV 25862",
+    "coordinates": [38.0700, -81.0758],
+    "description": "Head southwest down the Shenandoah Valley on I-81 S, then cut west across the Allegheny Mountains via I-64 W and US-19 N (~210 mi, all Eastern Time). Short, pretty travel day!",
+    "details": {
+      "Distance": "~210 miles",
+      "Time Zone": "Eastern Time (ET)"
+    }
+  },
+  {
+    "id": "ap-d5-2",
+    "type": "activity",
+    "title": "Canyon Rim Visitor Center & Bridge Overlook",
+    "dayNumber": 5,
+    "startTime": "12:15",
+    "duration": 1.0,
+    "location": "Canyon Rim Visitor Center",
+    "address": "162 Visitor Center Rd, Lansing, WV 25862",
+    "coordinates": [38.0700, -81.0758],
+    "description": "Walk down the 178-step boardwalk for your jaw-dropping first view of the 876-foot-tall New River Gorge Bridge — one of the longest single-span steel arch bridges in the Western Hemisphere! Grab Junior Ranger booklets & confirm tomorrow's rafting check-in.",
+    "details": {
+      "Entrance Fee": "Free (New River Gorge has no park entrance fee!)",
+      "Bridge Height": "876 feet above the New River"
+    }
+  },
+  {
+    "id": "ap-d5-3",
+    "type": "activity",
+    "title": "Long Point Trail (Classic Bridge View Hike)",
+    "dayNumber": 5,
+    "priority": 1,
+    "startTime": "14:45",
+    "duration": 2.0,
+    "location": "Long Point Trailhead",
+    "address": "Newton Rd, Fayetteville, WV 25840",
+    "coordinates": [38.0417, -81.0781],
+    "description": "Arguably the most photogenic vista in the entire park — a mostly gentle 3.2-mile out-and-back through cool summer woods leading onto a rocky promontory staring straight at the towering steel arch of the New River Gorge Bridge.",
+    "details": {
+      "Distance": "3.2 miles round-trip",
+      "Elevation Gain": "~320 feet (mostly on the final stretch)",
+      "Difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "ap-d5-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Hawks Nest State Park Overlook",
+    "dayNumber": 5,
+    "duration": 0.75,
+    "location": "Hawks Nest State Park, Ansted, WV",
+    "address": "49 Hawks Nest Rd, Ansted, WV 25812",
+    "coordinates": [38.1172, -81.1190],
+    "description": "Dramatic cliffside overlook 585 feet above the New River Gorge lake and dam, just 15 minutes west of Fayetteville on US-60."
+  },
+  {
+    "id": "ap-d6-1",
+    "type": "activity",
+    "title": "Lower New River Whitewater Rafting (Class III–V)",
+    "dayNumber": 6,
+    "priority": 1,
+    "startTime": "08:30",
+    "duration": 6.0,
+    "location": "Adventures on the Gorge / ACE Adventure Resort",
+    "address": "219 Chestnutburg Rd, Lansing, WV 25862",
+    "coordinates": [38.0695, -81.0920],
+    "description": "The centerpiece adventure of the whole trip! Paddle big, roller-coaster Class III–V rapids right through the deepest gorge in the East — floating directly underneath the massive New River Gorge Bridge at the finish! In July, water temps average a comfortable ~70°F and Abram (12) meets the standard age minimum (12+) for the Lower New! Book several weeks ahead.",
+    "details": {
+      "Minimum Age": "12 years old (some outfitters allow 10–11 in oar rafts; verify when booking)",
+      "Rapids": "Class III–V (intense, splashy, unforgettable!)",
+      "Reservation": "Required — Adventures on the Gorge, ACE Adventure Resort, or Cantrell Ultimate Rafting",
+      "Tip": "Leave phones/jewelry in the car; wear secure water shoes/Tevas (no flip-flops!)"
+    }
+  },
+  {
+    "id": "ap-d6-2",
+    "type": "activity",
+    "title": "Post-Rafting Pool & Downtime",
+    "dayNumber": 6,
+    "startTime": "15:00",
+    "duration": 2.5,
+    "location": "Fayetteville / Lansing Lodging",
+    "address": "103 Elliots Way, Fayetteville, WV 25840",
+    "coordinates": [38.0558, -81.1066],
+    "description": "Rinse off river mud, hang wet gear to dry, relax by the pool, and recharge before a hearty Fayetteville pizza/burger dinner. Teens will be happily exhausted after 6 hours on the river!"
+  },
+  {
+    "id": "ap-d6-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Upper New River Family Rafting (Calmer Swap)",
+    "dayNumber": 6,
+    "duration": 5.0,
+    "location": "Adventures on the Gorge, Lansing, WV",
+    "address": "219 Chestnutburg Rd, Lansing, WV 25862",
+    "coordinates": [38.0695, -81.0920],
+    "description": "Great alternative to the Lower New if the family prefers milder Class I–III rapids, calm swimming stretches, jump rocks, and inflatable duckies (kayaks)!",
+    "details": {
+      "Minimum Age": "6+ years old",
+      "Rapids": "Class I–III (relaxed & swim-friendly)"
+    }
+  },
+  {
+    "id": "ap-d6-alt-2",
+    "skip": true,
+    "type": "activity",
+    "title": "Sandstone Falls Boardwalk & Overlook",
+    "dayNumber": 6,
+    "duration": 2.5,
+    "location": "Sandstone Falls, Hinton, WV",
+    "address": "River Rd, Sandstone, WV 25985",
+    "coordinates": [37.7568, -80.9061],
+    "description": "The largest waterfall on the New River (1,500 ft wide!). Scenic boardwalk across river islands — located ~1 hour south of Fayetteville."
+  },
+  {
+    "id": "ap-d6-alt-3",
+    "skip": true,
+    "type": "activity",
+    "title": "TreeTops Zipline Canopy Tour",
+    "dayNumber": 6,
+    "duration": 3.0,
+    "location": "Adventures on the Gorge, Lansing, WV",
+    "address": "219 Chestnutburg Rd, Lansing, WV 25862",
+    "coordinates": [38.0695, -81.0920],
+    "description": "10 ziplines and 5 skybridges soaring through the forest canopy right near the gorge rim — awesome bonus adrenaline option."
+  },
+  {
+    "id": "ap-d7-1",
+    "type": "activity",
+    "title": "New River Gorge Bridge Walk",
+    "dayNumber": 7,
+    "priority": 1,
+    "startTime": "09:00",
+    "duration": 2.5,
+    "location": "Bridge Walk Headquarters",
+    "address": "57 Fayette Mine Rd, Lansing, WV 25862",
+    "coordinates": [38.0681, -81.0793],
+    "description": "Bucket-list teen moment! Harness up and stroll the 24-inch-wide steel catwalk spanning the full 3,030-foot length of the bridge — 851 feet straight down to the New River where you just rafted yesterday! Guided, super safe, and unforgettable.",
+    "details": {
+      "Minimum Age": "8+ (waist harness fits up to ~50\")",
+      "Walk Distance": "~1 mile total (~2–3 hours including gear-up)",
+      "Reservation": "Strongly recommended — book morning slot via BridgeWalk.com before July heat peaks",
+      "Tip": "Closed-toe shoes required; cameras/phones need a wrist/neck strap"
+    }
+  },
+  {
+    "id": "ap-d7-2",
+    "type": "activity",
+    "title": "Endless Wall Trail to Diamond Point",
+    "dayNumber": 7,
+    "priority": 1,
+    "startTime": "13:15",
+    "duration": 2.0,
+    "location": "Endless Wall — Fern Creek Trailhead",
+    "address": "Lansing-Edmond Rd, Lansing, WV 25862",
+    "coordinates": [38.0630, -81.0568],
+    "description": "Voted one of the best hikes in America! Cross Fern Creek on a wooden bridge, hike past rock climbers clinging to sheer sandstone cliffs, and step out onto Diamond Point Overlook for sweeping turquoise-river views straight down the gorge.",
+    "details": {
+      "Distance": "2.4 miles (lollipop/out-and-back; ~3 mi with road walk loop)",
+      "Difficulty": "Moderate (mostly rolling cliff-top trail)",
+      "Tip": "If Fern Creek lot is full, use the larger Nuttall parking lot 0.5 mi east"
+    }
+  },
+  {
+    "id": "ap-d7-3",
+    "type": "activity",
+    "title": "Thurmond Historic Ghost Town",
+    "dayNumber": 7,
+    "startTime": "15:45",
+    "duration": 2.0,
+    "location": "Thurmond Historic District",
+    "address": "Thurmond Rd, Thurmond, WV 25936",
+    "coordinates": [37.9570, -81.0786],
+    "description": "Take the winding 25-minute drive deep into the gorge to a remarkably preserved boom-and-bust coal railroad town (population ~5!) where active freight & Amtrak tracks still run straight down Main Street right past abandoned brick banks and hotels.",
+    "details": {
+      "Drive": "~25 min each way from Fayetteville",
+      "Tip": "Cell service disappears in the gorge — download offline maps before driving down!"
+    }
+  },
+  {
+    "id": "ap-d7-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Kaymoor Miners Trail (821 Wooden Steps)",
+    "dayNumber": 7,
+    "duration": 2.25,
+    "location": "Kaymoor Trailhead, Fayetteville, WV",
+    "address": "Kaymoor Rd, Fayetteville, WV 25840",
+    "coordinates": [38.0542, -81.0697],
+    "description": "Hike down to the ruins of the Kaymoor No. 1 coal mine processing plant, including 821 steep wooden stairs dropping down the canyon wall (and climbing right back up!). Awesome history if the crew has extra leg energy."
+  },
+  {
+    "id": "ap-d7-alt-2",
+    "skip": true,
+    "type": "activity",
+    "title": "Summersville Lake Swim & Paddleboard",
+    "dayNumber": 7,
+    "duration": 3.0,
+    "location": "Summersville Lake, Mt. Nebo, WV",
+    "address": "2981 Summersville Lake Rd, Summersville, WV 26651",
+    "coordinates": [38.2211, -80.8927],
+    "description": "Known as 'Little Bahamas of the East' for its clear sandstone-cliff coves — 25 min north of Fayetteville. Great spot to rent kayaks/paddleboards or swim."
+  },
+  {
+    "id": "ap-d8-1",
+    "type": "driving",
+    "title": "Drive — Fayetteville, WV to Dayton, OH",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "duration": 4.0,
+    "location": "Dayton, OH",
+    "address": "1100 Spaatz St, Wright-Patterson AFB, OH 45433",
+    "coordinates": [39.7810, -84.1095],
+    "description": "Begin heading northwest via I-64 W through Charleston and US-35 W across southern Ohio (~250 mi, Eastern Time). Arrives right around lunchtime at an incredible free stop!"
+  },
+  {
+    "id": "ap-d8-2",
+    "type": "activity",
+    "title": "National Museum of the U.S. Air Force",
+    "dayNumber": 8,
+    "priority": 1,
+    "startTime": "12:30",
+    "duration": 3.0,
+    "location": "National Museum of the U.S. Air Force",
+    "address": "1100 Spaatz St, Wright-Patterson AFB, OH 45433",
+    "coordinates": [39.7810, -84.1095],
+    "description": "The world's largest military aviation museum — four gigantic indoor air-conditioned hangars packed with the SR-71 Blackbird, B-2 Stealth Bomber, Apollo 15 command module, retired Air Force One jets, and WWII bombers. Completely FREE (admission and parking) and an absolute home run for teens!",
+    "details": {
+      "Admission": "Free (free parking too!)",
+      "Hours": "Daily 9:00 AM – 5:00 PM",
+      "Tip": "Start with Hangar 4 (Space & Presidential Gallery) and work back if short on time"
+    }
+  },
+  {
+    "id": "ap-d8-3",
+    "type": "driving",
+    "title": "Drive — Dayton, OH to Indianapolis, IN",
+    "dayNumber": 8,
+    "startTime": "15:45",
+    "duration": 2.0,
+    "location": "Indianapolis / Carmel, IN",
+    "address": "9625 N Meridian St, Indianapolis, IN 46290",
+    "coordinates": [39.9277, -86.1578],
+    "description": "Easy final 2-hour hop west on I-70 W to Indianapolis (~120 mi, Eastern Time). Sets up a relaxed final drive home on Sunday!"
+  },
+  {
+    "id": "ap-d8-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Jungle Jim's International Market (Quirky Detour)",
+    "dayNumber": 8,
+    "duration": 1.5,
+    "location": "Jungle Jim's International Market",
+    "address": "5440 Dixie Hwy, Fairfield, OH 45014",
+    "coordinates": [39.3364, -84.5300],
+    "description": "A wild 200,000-sq-ft food-lover wonderland near Cincinnati with animatronics, a massive hot-sauce wall, quirky themed bathrooms, and snacks from 70+ countries. Great alternative if skipping the Air Force Museum."
+  },
+  {
+    "id": "ap-d9-1",
+    "type": "driving",
+    "title": "Drive — Indianapolis, IN to Quad Cities, IL/IA",
+    "dayNumber": 9,
+    "startTime": "08:00",
+    "duration": 4.25,
+    "location": "Moline / Davenport (Quad Cities)",
+    "address": "4001 44th Ave, Moline, IL 61265",
+    "coordinates": [41.4648, -90.5112],
+    "description": "Head west on I-74 W across Illinois (~280 mi). NOTE: You gain an hour crossing from Eastern Time back to Central Time — departing at 8:00 AM ET puts you in the Quad Cities around 11:15 AM CT for lunch!",
+    "details": {
+      "Distance": "~280 miles",
+      "Time Zone": "ET → CT (gain 1 hour!)"
+    }
+  },
+  {
+    "id": "ap-d9-2",
+    "type": "driving",
+    "title": "Drive — Quad Cities to Des Moines, IA",
+    "dayNumber": 9,
+    "startTime": "12:15",
+    "duration": 2.75,
+    "location": "Des Moines, IA",
+    "address": "Des Moines, IA",
+    "coordinates": [41.5868, -93.6250],
+    "description": "Home stretch west along I-80 W (~175 mi, Central Time). Arrive home around 3:00 PM CT with plenty of Sunday afternoon left to unpack, wash rafting gear, and get ready for Monday!",
+    "details": {
+      "Distance": "~175 miles",
+      "Time Zone": "Central Time (CT)"
+    }
+  },
+  {
+    "id": "ap-d9-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Iowa 80 — World's Largest Truck Stop",
+    "dayNumber": 9,
+    "duration": 0.5,
+    "location": "Iowa 80 Truckstop, Walcott, IA",
+    "address": "755 W Iowa 80 Rd, Walcott, IA 52773",
+    "coordinates": [41.6152, -90.7814],
+    "description": "Classic quirky roadside pit stop right off I-80 just west of Davenport — free Trucking Museum next door, arcade, and endless road-trip snacks."
+  }
+]

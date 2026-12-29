@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ap-lodging-1",
+    "title": "Comfort Inn & Suites Porter (Indiana Dunes Gateway)",
+    "dayNumber": 1,
+    "nights": 1,
+    "freeBreakfast": true,
+    "earliestStart": "15:00",
+    "latestStart": "22:00",
+    "location": "Comfort Inn & Suites Porter near Indiana Dunes",
+    "address": "1800 W US-20, Porter, IN 46304",
+    "coordinates": [41.6177, -87.0928],
+    "description": "Budget-friendly family suite hotel ~10 min from West Beach & Indiana Dunes State Park with free hot breakfast and indoor pool. Great value vs. pricey lakefront rentals on summer Saturdays. Alternatives: Best Western Indian Oak or Hilton Garden Inn Chesterton."
+  },
+  {
+    "id": "ap-lodging-2",
+    "title": "Hampton Inn & Suites Streetsboro, OH (Midway Stop)",
+    "dayNumber": 2,
+    "nights": 1,
+    "freeBreakfast": true,
+    "earliestStart": "15:00",
+    "latestStart": "22:00",
+    "location": "Hampton Inn & Suites Cleveland-Southeast/Streetsboro",
+    "address": "800 Mondial Pkwy, Streetsboro, OH 44241",
+    "coordinates": [41.2452, -81.3666],
+    "description": "Clean, affordable highway-hub stop right off the Ohio Turnpike (I-80) with studio suites, indoor pool, free breakfast, and only ~15–20 min from Cuyahoga Valley NP if you want to tackle the optional Ledges or Brandywine Falls stop. Cheaper alternative: Motel 6 or Fairfield/Wingate nearby."
+  },
+  {
+    "id": "ap-lodging-3",
+    "title": "Quality Inn Luray (or Luray Mountain Cabin)",
+    "dayNumber": 3,
+    "nights": 2,
+    "freeBreakfast": true,
+    "earliestStart": "15:00",
+    "latestStart": "22:00",
+    "location": "Quality Inn Luray",
+    "address": "410 W Main St, Luray, VA 22835",
+    "coordinates": [38.6649, -78.4682],
+    "description": "Value-oriented gateway stay in Luray — ~5 min to Luray Caverns, ~15 min to Shenandoah's Thornton Gap Entrance, free breakfast, and outdoor pool. Much more affordable than Skyland/Big Meadows in-park lodges! Alternative: book a 2-night private cabin near Lake Arrowhead or Front Royal for extra space and a kitchen."
+  },
+  {
+    "id": "ap-lodging-4",
+    "title": "Quality Inn New River Gorge (or Fayetteville Cabin)",
+    "dayNumber": 5,
+    "nights": 3,
+    "freeBreakfast": true,
+    "earliestStart": "15:00",
+    "latestStart": "22:00",
+    "location": "Quality Inn New River Gorge",
+    "address": "103 Elliots Way, Fayetteville, WV 25840",
+    "coordinates": [38.0558, -81.1066],
+    "description": "Right in Fayetteville — 5–10 min from Canyon Rim Visitor Center, Bridge Walk, Long Point, Endless Wall, and rafting outfitters, with free breakfast and an outdoor pool for post-rafting recovery. Alternative for a splurge/cabin vibe: Adventures on the Gorge (219 Chestnutburg Rd, Lansing) or a local VRBO cabin near Oak Hill/Fayetteville."
+  },
+  {
+    "id": "ap-lodging-5",
+    "title": "Drury Plaza Hotel Indianapolis Carmel",
+    "dayNumber": 8,
+    "nights": 1,
+    "freeBreakfast": true,
+    "earliestStart": "15:00",
+    "latestStart": "22:00",
+    "location": "Drury Plaza Hotel Indianapolis Carmel",
+    "address": "9625 N Meridian St, Indianapolis, IN 46290",
+    "coordinates": [39.9277, -86.1578],
+    "description": "Huge value for families on the final road-trip night — free hot breakfast, indoor/outdoor pool, AND free 5:30 PM 'Kickback' hot food & drinks (great backup if you don't want to drive downtown for dinner). Easy morning jump west onto I-465 → I-74."
+  }
+]

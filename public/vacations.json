@@ -19,5 +19,12 @@
     "description": "Suggested 6-day relaxed trip for mid April 2027 (warm & sunny, good wildlife visibility, very low bugs). Split stay: 3 nights oceanfront in Key Largo (Biscayne, Keys & beach time) + 2 nights in Doral/West Miami (unhurried Shark Valley, airboat ride, peacock bass fishing & easy MIA departure).",
     "startDate": "2027-04-17",
     "folderName": "south-florida"
+  },
+  {
+    "id": "appalachian-parks",
+    "title": "Indiana Dunes, Shenandoah & New River Gorge",
+    "description": "Suggested 9-day road trip from Des Moines for mid-July 2027 (Sat–Sun, only 5 PTO days): warm Lake Michigan swimming at Indiana Dunes, Skyline Drive & rock scrambles in Shenandoah, and peak-season Lower New rafting + Bridge Walk in New River Gorge. Cuyahoga Valley is trimmed to optional Day 2 stopover alternates to keep the pace relaxed for teens/tweens.",
+    "startDate": "2027-07-17",
+    "folderName": "appalachian-parks"
   }
 ]
