@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ca-lodging-1",
+    "title": "Yosemite Gateway Hotel / Cabin (El Portal)",
+    "dayNumber": 1,
+    "nights": 3,
+    "freeBreakfast": false,
+    "earliestStart": "16:00",
+    "latestStart": "22:00",
+    "location": "Yosemite View Lodge (or Mariposa / Midpines cabin)",
+    "address": "11136 CA-140, El Portal, CA 95318",
+    "coordinates": [37.6787, -119.7648],
+    "description": "Gateway base just outside Yosemite's Arch Rock Entrance (~25 min to Yosemite Valley). Stay in El Portal for shortest drive times, or look at cabins/hotels in Midpines or Mariposa (45–60 min out) for lower June rates."
+  },
+  {
+    "id": "ca-lodging-2",
+    "title": "Sequoia Gateway Hotel / Cabin (Three Rivers)",
+    "dayNumber": 4,
+    "nights": 2,
+    "freeBreakfast": true,
+    "earliestStart": "15:00",
+    "latestStart": "22:00",
+    "location": "Comfort Inn & Suites Sequoia / Kings Canyon (or riverfront cabin)",
+    "address": "40820 Sierra Dr, Three Rivers, CA 93271",
+    "coordinates": [36.4259, -118.9146],
+    "description": "Gateway base just outside Sequoia's South (Ash Mountain) Entrance along the Kaweah River (~1 hr to General Sherman Tree). Plenty of family-friendly motels and vacation cabins in Three Rivers, with restaurants right in town."
+  }
+]

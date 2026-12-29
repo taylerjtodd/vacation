@@ -5,5 +5,12 @@
     "description": "A road trip to Yellowstone and Grand Teton National Parks. On the way there we are stopping at a waterpark hotel in Rapid City, SD.",
     "startDate": "2026-06-06",
     "folderName": "yellowstone"
+  },
+  {
+    "id": "california",
+    "title": "California: Yosemite, Sequoia & Kings Canyon",
+    "description": "Suggested 6-day fly-and-drive Sierra Nevada itinerary for early June 2027 (peak waterfalls, wildflowers, mild weather), staying outside the parks in gateway hotels or cabins. Fly into Sacramento (SMF) or San Francisco (SFO) and depart from Fresno (FAT).",
+    "startDate": "2027-06-05",
+    "folderName": "california"
   }
 ]

@@ -37,7 +37,9 @@ export function useVacationData(setActiveTab: (tab: string) => void) {
       .then((data: Vacation[]) => {
         setVacations(data);
         if (data.length > 0) {
-          setCurrentVacation(data[0]);
+          const savedId = localStorage.getItem('selectedVacationId');
+          const initial = data.find(v => v.id === savedId) ?? data[0];
+          setCurrentVacation(initial);
         } else {
           setLoading(false);
           setError('No vacations found.');
@@ -49,6 +51,14 @@ export function useVacationData(setActiveTab: (tab: string) => void) {
         setLoading(false);
       });
   }, []);
+
+  const selectVacation = (id: string) => {
+    const found = vacations.find(v => v.id === id);
+    if (!found || found.id === currentVacation?.id) return;
+    localStorage.setItem('selectedVacationId', found.id);
+    setError(null);
+    setCurrentVacation(found);
+  };
 
   useEffect(() => {
     if (!currentVacation) return;
@@ -246,6 +256,7 @@ export function useVacationData(setActiveTab: (tab: string) => void) {
   return {
     vacations,
     currentVacation,
+    selectVacation,
     events,
     diningOptions,
     packingList,

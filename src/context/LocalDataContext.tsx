@@ -21,13 +21,20 @@ const defaultLocalData: LocalData = {
 
 const LocalDataContext = createContext<LocalDataContextValue | null>(null);
 
-function getInitialLocalData(): LocalData {
-  const saved = localStorage.getItem('vacationData');
+function getStorageKey(vacationId: string): string {
+  return `vacationData:${vacationId}`;
+}
+
+function getInitialLocalData(vacationId: string): LocalData {
+  const saved = localStorage.getItem(getStorageKey(vacationId));
 
   if (saved) {
     try {
       const parsed = JSON.parse(saved);
+      if (!parsed.completedEvents) parsed.completedEvents = {};
       if (!parsed.completedPacking) parsed.completedPacking = {};
+      if (!parsed.confirmations) parsed.confirmations = {};
+      if (typeof parsed.notes !== 'string') parsed.notes = '';
       if (typeof parsed.hideCompletedEvents !== 'boolean') parsed.hideCompletedEvents = false;
       return parsed;
     } catch (error) {
@@ -38,12 +45,12 @@ function getInitialLocalData(): LocalData {
   return defaultLocalData;
 }
 
-export function LocalDataProvider({ children }: { children: ReactNode }) {
-  const [localData, setLocalData] = useState<LocalData>(getInitialLocalData);
+export function LocalDataProvider({ vacationId, children }: { vacationId: string; children: ReactNode }) {
+  const [localData, setLocalData] = useState<LocalData>(() => getInitialLocalData(vacationId));
 
   useEffect(() => {
-    localStorage.setItem('vacationData', JSON.stringify(localData));
-  }, [localData]);
+    localStorage.setItem(getStorageKey(vacationId), JSON.stringify(localData));
+  }, [vacationId, localData]);
 
   const value: LocalDataContextValue = {
     localData,

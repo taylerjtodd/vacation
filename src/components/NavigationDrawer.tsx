@@ -9,7 +9,9 @@ interface Props {
   setActiveTab: (tab: string) => void;
   isOpen: boolean;
   onClose: () => void;
+  vacations: Vacation[];
   vacation: Vacation | null;
+  onSelectVacation: (id: string) => void;
   eventsCount: number;
   diningCount: number;
   packingList: PackingItem[];
@@ -21,7 +23,9 @@ export default function NavigationDrawer({
   setActiveTab,
   isOpen,
   onClose,
+  vacations,
   vacation,
+  onSelectVacation,
   eventsCount,
   diningCount,
   packingList,
@@ -66,15 +70,33 @@ export default function NavigationDrawer({
         {/* Top Header */}
         <div className="p-5 border-b border-slate-100 dark:border-slate-700/50">
           <div className="flex items-start justify-between gap-4">
-            <div>
+            <div className="flex-1 min-w-0">
               <span className="text-xs font-semibold uppercase tracking-wider text-blue-500">Trip Navigator</span>
-              <h2 className="text-xl font-bold text-slate-950 dark:text-white line-clamp-1 mt-1">
-                {vacation?.title || 'Vacation'}
-              </h2>
+              {vacations.length > 1 ? (
+                <select
+                  aria-label="Select vacation"
+                  value={vacation?.id || ''}
+                  onChange={(e) => {
+                    onSelectVacation(e.target.value);
+                    onClose();
+                  }}
+                  className="w-full mt-2 px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm font-bold text-slate-950 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/40 focus:border-blue-500 cursor-pointer transition-colors"
+                >
+                  {vacations.map((v) => (
+                    <option key={v.id} value={v.id}>
+                      {v.title}
+                    </option>
+                  ))}
+                </select>
+              ) : (
+                <h2 className="text-xl font-bold text-slate-950 dark:text-white line-clamp-1 mt-1">
+                  {vacation?.title || 'Vacation'}
+                </h2>
+              )}
             </div>
             <button
               onClick={onClose}
-              className="p-1.5 rounded-lg text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+              className="p-1.5 rounded-lg text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors shrink-0"
               aria-label="Close menu"
             >
               <X size={20} className="hover:rotate-90 transition-transform duration-200" />
@@ -159,7 +181,7 @@ export default function NavigationDrawer({
           <div className="bg-white dark:bg-slate-800 rounded-2xl p-6 max-w-sm w-full shadow-xl border border-slate-200 dark:border-slate-700 animate-in zoom-in-95 duration-200">
             <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50 mb-2">Clear Local Data</h2>
             <p className="text-slate-500 dark:text-slate-400 mb-6 text-sm leading-relaxed">
-              Are you sure you want to clear all local data? This will reset your packing checklist and completed items.
+              Are you sure you want to clear all local data for {vacation?.title || 'this vacation'}? This will reset its packing checklist, confirmations, notes, and completed items.
             </p>
             <div className="flex justify-end gap-3">
               <button

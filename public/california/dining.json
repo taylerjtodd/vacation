@@ -1,0 +1,163 @@
+[
+  {
+    "id": "ca-dining-d1-dinner",
+    "type": "dining",
+    "title": "Dinner — Canyon Bar and Grill",
+    "dayNumber": 1,
+    "startTime": "18:30",
+    "duration": 1.25,
+    "location": "Canyon Bar and Grill (El Portal)",
+    "address": "11136 CA-140, El Portal, CA 95318",
+    "coordinates": [37.6787, -119.7648],
+    "description": "Casual, no-frills local spot right at the park gateway in El Portal. Hearty burgers, pub fare, and a cold drink after travel day.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "American / Bar & Grill",
+      "Reservation": "Not Required"
+    }
+  },
+  {
+    "id": "ca-dining-d2-lunch",
+    "type": "dining",
+    "title": "🧺 Picnic Lunch — Cook's Meadow",
+    "dayNumber": 2,
+    "startTime": "12:00",
+    "duration": 0.75,
+    "location": "Cook's Meadow / Swinging Bridge Picnic Area",
+    "coordinates": [37.7429, -119.5898],
+    "description": "Pack trail sandwiches and eat beside the Merced River with direct views of Upper and Lower Yosemite Falls booming down the cliffs.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Packed Picnic",
+      "Tip": "Keep food within arm's reach — squirrels and jays are bold!"
+    }
+  },
+  {
+    "id": "ca-dining-d2-dinner",
+    "type": "dining",
+    "title": "Dinner — Curry Village Pizza Deck",
+    "dayNumber": 2,
+    "startTime": "17:00",
+    "duration": 1.25,
+    "location": "Curry Village, Yosemite Valley",
+    "coordinates": [37.7377, -119.5724],
+    "description": "Classic post-hike open-air pizza deck right beneath Glacier Point's granite walls. Super family-friendly and casual after tackling the Mist Trail.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Pizza & Draft Beer",
+      "Reservation": "Not Required (First Come)"
+    }
+  },
+  {
+    "id": "ca-dining-d3-lunch",
+    "type": "dining",
+    "title": "🧺 Picnic Lunch — Mirror Lake Shoreline",
+    "dayNumber": 3,
+    "startTime": "11:30",
+    "duration": 0.75,
+    "location": "Mirror Lake, Yosemite Valley",
+    "coordinates": [37.7484, -119.5495],
+    "description": "Packed lunch along the calm shoreline or boulders by Tenaya Creek with Half Dome towering overhead.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Packed Picnic",
+      "Tip": "Pack out all trash — no trailside bins"
+    }
+  },
+  {
+    "id": "ca-dining-d3-dinner",
+    "type": "dining",
+    "title": "Dinner — Mountain Room Restaurant",
+    "dayNumber": 3,
+    "startTime": "19:00",
+    "duration": 1.5,
+    "location": "Yosemite Valley Lodge",
+    "coordinates": [37.7443, -119.5985],
+    "description": "Sit-down dinner with massive windows looking straight out at Yosemite Falls. Great steaks, sustainable seafood, and pasta for your final night in the Valley.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "American / Steak & Seafood",
+      "Reservation": "Recommended"
+    }
+  },
+  {
+    "id": "ca-dining-d4-lunch",
+    "type": "dining",
+    "title": "🧺 Picnic Lunch — Mariposa Grove",
+    "dayNumber": 4,
+    "startTime": "12:00",
+    "duration": 0.75,
+    "location": "Mariposa Grove Welcome Plaza Picnic Area",
+    "coordinates": [37.5015, -119.6095],
+    "description": "Grab picnic tables near the Welcome Plaza before hitting the road south toward Kings Canyon.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Packed Picnic"
+    }
+  },
+  {
+    "id": "ca-dining-d4-dinner",
+    "type": "dining",
+    "title": "Dinner — The Gateway Restaurant",
+    "dayNumber": 4,
+    "startTime": "18:30",
+    "duration": 1.5,
+    "location": "The Gateway Restaurant & Lodge (Three Rivers)",
+    "address": "45978 Sierra Dr, Three Rivers, CA 93271",
+    "coordinates": [36.4468, -118.8242],
+    "description": "Relaxed riverside dining with an outdoor deck sitting right over the Kaweah River just outside Sequoia's South Entrance. Steaks, seafood, pasta, and great sunset atmosphere.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "American / Continental",
+      "Reservation": "Recommended"
+    }
+  },
+  {
+    "id": "ca-dining-d5-lunch",
+    "type": "dining",
+    "title": "Lunch — Lodgepole Market & Grill (or Picnic)",
+    "dayNumber": 5,
+    "startTime": "12:00",
+    "duration": 1,
+    "location": "Lodgepole Village, Sequoia National Park",
+    "coordinates": [36.6048, -118.7274],
+    "description": "Quick burgers, hot sandwiches, and grab-and-go wraps near the General Sherman area — or pack a picnic to eat near Crescent Meadow.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Grill / Grab-and-Go or Picnic"
+    }
+  },
+  {
+    "id": "ca-dining-d5-dinner",
+    "type": "dining",
+    "title": "Dinner — River View Grill & Bar",
+    "dayNumber": 5,
+    "startTime": "18:30",
+    "duration": 1.25,
+    "location": "River View Grill & Bar (Three Rivers)",
+    "address": "42323 Sierra Dr, Three Rivers, CA 93271",
+    "coordinates": [36.4493, -118.8997],
+    "description": "Family-friendly spot right on the bank of the Kaweah River with a shaded patio, signature burgers, pub classics, and local craft beers. Casual backup: Quesadilla Gorilla in town.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "American Grill & Craft Beer",
+      "Reservation": "Not Required"
+    }
+  },
+  {
+    "id": "ca-dining-d6-lunch",
+    "type": "dining",
+    "title": "Lunch — Grant Grove Restaurant / Walk-Up Window",
+    "dayNumber": 6,
+    "startTime": "12:00",
+    "duration": 1,
+    "location": "Grant Grove Village, Kings Canyon",
+    "coordinates": [36.7408, -118.9634],
+    "description": "Sit-down lodge dining or quick pizzas, sandwiches, and ice cream from the walk-up window before heading down Hwy 180 to Fresno Airport (FAT).",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "American / Casual",
+      "Tip": "Check seasonal hours and keep snacks on hand"
+    }
+  }
+]

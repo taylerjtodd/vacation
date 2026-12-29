@@ -1,0 +1,435 @@
+[
+  {
+    "id": "ca-d1-1",
+    "type": "driving",
+    "title": "Fly In & Drive to Yosemite Gateway (El Portal)",
+    "dayNumber": 1,
+    "startTime": "09:00",
+    "duration": 3.5,
+    "address": "11136 CA-140, El Portal, CA 95318",
+    "coordinates": [37.6787, -119.7648],
+    "description": "Fly into Sacramento (SMF, ~3.25 hrs) or San Francisco (SFO, ~4 hrs), pick up your rental car, and drive east into the Sierra foothills along CA-140.",
+    "details": {
+      "Suggested Gateways": "SMF or SFO (open-jaw to FAT)",
+      "Note": "Stock up on groceries, water & snacks before entering the foothills"
+    }
+  },
+  {
+    "id": "ca-d1-2",
+    "type": "activity",
+    "title": "Arch Rock Entrance & Bridalveil Fall",
+    "dayNumber": 1,
+    "priority": 1,
+    "duration": 1.25,
+    "location": "Bridalveil Fall Trail, Yosemite Valley",
+    "coordinates": [37.7166, -119.6494],
+    "description": "Enter Yosemite via the Arch Rock Entrance and stop at the paved 0.5-mile round-trip trail to Bridalveil Fall. In early June, snowmelt makes it roar — expect heavy mist at the viewing platform!",
+    "details": {
+      "Distance": "0.5 miles RT",
+      "Difficulty": "Easy (paved)",
+      "Tip": "Bring a light rain jacket for the waterfall spray"
+    }
+  },
+  {
+    "id": "ca-d1-3",
+    "type": "activity",
+    "title": "Tunnel View Overlook",
+    "dayNumber": 1,
+    "priority": 1,
+    "duration": 0.5,
+    "location": "Tunnel View, Wawona Rd (Hwy 41)",
+    "coordinates": [37.7156, -119.6776],
+    "description": "Short drive up Hwy 41 to the iconic panoramic viewpoint framing El Capitan, Half Dome, and Bridalveil Fall. Spectacular in late-afternoon light.",
+    "details": {
+      "Difficulty": "Easy (roadside overlook)",
+      "Best Time": "Late afternoon / golden hour"
+    }
+  },
+  {
+    "id": "ca-d2-1",
+    "type": "activity",
+    "title": "Lower Yosemite Fall Trail",
+    "dayNumber": 2,
+    "priority": 1,
+    "startTime": "08:00",
+    "duration": 1,
+    "location": "Lower Yosemite Fall Trailhead",
+    "coordinates": [37.7495, -119.5963],
+    "description": "Arrive early (before 9 AM) to beat summer parking traffic — no timed-entry reservation is required, so mornings fill up fast. Walk the paved 1.2-mile loop right to the base of North America's tallest waterfall at peak June flow.",
+    "details": {
+      "Distance": "1.2 miles loop",
+      "Difficulty": "Easy (paved)",
+      "Elevation Gain": "50 ft",
+      "Tip": "Arrive before 9:00 AM for Valley parking"
+    }
+  },
+  {
+    "id": "ca-d2-2",
+    "type": "activity",
+    "title": "Cook's Meadow Loop",
+    "dayNumber": 2,
+    "duration": 1,
+    "location": "Cook's Meadow, Yosemite Valley",
+    "coordinates": [37.7429, -119.5898],
+    "description": "Flat boardwalk and meadow loop linking Sentinel Bridge with Yosemite Falls views. Incredible reflections of Half Dome and great wildlife/birding habitat.",
+    "details": {
+      "Distance": "1.0 mile loop",
+      "Difficulty": "Easy (flat boardwalk)",
+      "Shoe Recommendation": "Walking shoes"
+    }
+  },
+  {
+    "id": "ca-d2-3",
+    "type": "activity",
+    "title": "Mist Trail to Vernal Fall Footbridge",
+    "dayNumber": 2,
+    "priority": 1,
+    "startTime": "13:30",
+    "duration": 2,
+    "location": "Happy Isles Trailhead, Yosemite Valley",
+    "coordinates": [37.7327, -119.5586],
+    "description": "Take the free Valley Shuttle to Happy Isles and hike the paved climb to the Vernal Fall Footbridge for a dramatic close-up of the rushing Merced River and lower Vernal Fall.",
+    "details": {
+      "Distance": "1.6 miles RT",
+      "Difficulty": "Moderate",
+      "Elevation Gain": "400 ft",
+      "Shoe Recommendation": "Hiking shoes with good grip"
+    }
+  },
+  {
+    "id": "ca-d2-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Mist Trail Extension — Top of Vernal Fall",
+    "dayNumber": 2,
+    "duration": 1.5,
+    "location": "Vernal Fall, Yosemite Valley",
+    "coordinates": [37.7277, -119.5442],
+    "description": "Continue up 600+ slick granite steps right alongside the waterfall spray to the top of Vernal Fall (3 miles RT total, ~1,000 ft gain). Pack rain jackets and extra socks if doing this stretch!",
+    "details": {
+      "Distance": "3.0 miles RT (total)",
+      "Difficulty": "Moderate / Strenuous",
+      "Elevation Gain": "1,000 ft"
+    }
+  },
+  {
+    "id": "ca-d2-4",
+    "type": "activity",
+    "title": "Valley View Sunset Stop",
+    "dayNumber": 2,
+    "startTime": "18:00",
+    "duration": 0.5,
+    "location": "Valley View, Northside Dr",
+    "coordinates": [37.7176, -119.6606],
+    "description": "Pull out along Northside Drive on your way back to El Portal for a classic river-level mirror view of El Capitan, Bridalveil Fall, and Cathedral Rocks.",
+    "details": {
+      "Difficulty": "Easy (roadside pullout)",
+      "Best Time": "Sunset"
+    }
+  },
+  {
+    "id": "ca-d3-1",
+    "type": "activity",
+    "title": "Yosemite Valley Bike Ride & Mirror Lake",
+    "dayNumber": 3,
+    "priority": 1,
+    "startTime": "08:30",
+    "duration": 2.5,
+    "location": "Mirror Lake Trailhead, Yosemite Valley",
+    "coordinates": [37.7484, -119.5495],
+    "description": "Rent bikes in Yosemite Valley (Curry Village or Yosemite Valley Lodge) and cruise the flat, mostly paved bike paths out to Mirror Lake — right beneath Half Dome's sheer north face. Optional 5-mile loop around the lake.",
+    "details": {
+      "Distance": "2.0–5.0 miles (bike + walk)",
+      "Difficulty": "Easy",
+      "Tip": "Mirror Lake is fullest in late spring and early summer"
+    }
+  },
+  {
+    "id": "ca-d3-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Merced River Shore Fishing",
+    "dayNumber": 3,
+    "duration": 2,
+    "location": "Merced River, Yosemite Valley / El Portal",
+    "coordinates": [37.7195, -119.6540],
+    "description": "Spin-fish for rainbow and brown trout along the Merced River. Check current park regulations for barbless hook rules and carry a valid California Fishing License (ages 16+).",
+    "details": {
+      "Permit Required": "Yes (California Fishing License, 16+)",
+      "Rules": "Barbless hooks in Yosemite Valley"
+    }
+  },
+  {
+    "id": "ca-d3-2",
+    "type": "driving",
+    "title": "Drive to Glacier Point",
+    "dayNumber": 3,
+    "startTime": "13:00",
+    "duration": 1,
+    "location": "Glacier Point, Yosemite",
+    "coordinates": [37.7304, -119.5734],
+    "description": "Scenic mountain drive up Glacier Point Road (~3,200 ft above the Valley floor) — check NPS status in heavy snow years, as opening typically happens late May to early June."
+  },
+  {
+    "id": "ca-d3-3",
+    "type": "activity",
+    "title": "Glacier Point & Sentinel Dome Hike",
+    "dayNumber": 3,
+    "priority": 1,
+    "duration": 2.5,
+    "location": "Sentinel Dome Trailhead, Glacier Point Rd",
+    "coordinates": [37.7124, -119.5858],
+    "description": "Take in the jaw-dropping overlooks at Glacier Point, then hike the relatively short climb up Sentinel Dome for 360-degree views of Half Dome, Yosemite Falls, and the High Sierra.",
+    "details": {
+      "Distance": "2.2 miles RT",
+      "Difficulty": "Easy / Moderate",
+      "Elevation Gain": "400 ft",
+      "Shoe Recommendation": "Hiking shoes / boots"
+    }
+  },
+  {
+    "id": "ca-d3-alt-2",
+    "skip": true,
+    "type": "activity",
+    "title": "Taft Point & The Fissures",
+    "dayNumber": 3,
+    "duration": 1.75,
+    "location": "Taft Point Trailhead, Glacier Point Rd",
+    "coordinates": [37.7124, -119.5858],
+    "description": "Shares the same trailhead as Sentinel Dome. A dramatic cliff-edge viewpoint with deep rock fissures plunging straight into Yosemite Valley — keep kids close near the unfenced drop-offs!",
+    "details": {
+      "Distance": "2.2 miles RT",
+      "Difficulty": "Easy / Moderate",
+      "Elevation Gain": "200 ft"
+    }
+  },
+  {
+    "id": "ca-d3-alt-3",
+    "skip": true,
+    "type": "activity",
+    "title": "Tioga Pass & Tuolumne Meadows (Snow Permitting)",
+    "dayNumber": 3,
+    "duration": 5,
+    "location": "Tuolumne Meadows, Tioga Rd (Hwy 120)",
+    "coordinates": [37.8753, -119.3575],
+    "description": "If Tioga Road opens early in 2027, swap Glacier Point for an alpine high-country day featuring Olmsted Point, Tenaya Lake shoreline, and subalpine meadows.",
+    "details": {
+      "Elevation": "8,600 ft",
+      "Tip": "Verify Tioga Rd opening date on NPS.gov before planning"
+    }
+  },
+  {
+    "id": "ca-d4-1",
+    "type": "driving",
+    "title": "Drive to Mariposa Grove (South Entrance)",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "duration": 1.25,
+    "location": "Mariposa Grove Welcome Plaza",
+    "coordinates": [37.5015, -119.6095],
+    "description": "Check out of your Yosemite gateway hotel/cabin and head south via Hwy 41 to the Mariposa Grove Welcome Plaza, then hop on the free shuttle into the grove."
+  },
+  {
+    "id": "ca-d4-2",
+    "type": "activity",
+    "title": "Mariposa Grove — Grizzly Giant Loop Trail",
+    "dayNumber": 4,
+    "priority": 1,
+    "duration": 2.25,
+    "location": "Mariposa Grove of Giant Sequoias",
+    "coordinates": [37.5015, -119.6095],
+    "description": "Walk among 500+ mature giant sequoias, including the ~3,000-year-old Grizzly Giant and the California Tunnel Tree. Great family-friendly introduction to the Big Trees.",
+    "details": {
+      "Distance": "2.0 miles loop",
+      "Difficulty": "Easy / Moderate",
+      "Elevation Gain": "300 ft",
+      "Shoe Recommendation": "Hiking shoes"
+    }
+  },
+  {
+    "id": "ca-d4-3",
+    "type": "driving",
+    "title": "Drive to Three Rivers (Sequoia Gateway)",
+    "dayNumber": 4,
+    "duration": 3,
+    "address": "40820 Sierra Dr, Three Rivers, CA 93271",
+    "coordinates": [36.4259, -118.9146],
+    "description": "Scenic drive south through the Central Valley foothills to Three Rivers along the Kaweah River — your gateway base outside Sequoia's South (Ash Mountain) Entrance."
+  },
+  {
+    "id": "ca-d5-1",
+    "type": "driving",
+    "title": "Drive into Sequoia (General Sherman)",
+    "dayNumber": 5,
+    "startTime": "08:00",
+    "duration": 1,
+    "location": "General Sherman Tree Main Parking",
+    "coordinates": [36.5817, -118.7514],
+    "description": "Enter Sequoia via the Ash Mountain / Hwy 198 entrance and climb the winding Generals Highway into the Giant Forest. Top off gas in Three Rivers before heading up."
+  },
+  {
+    "id": "ca-d5-2",
+    "type": "activity",
+    "title": "General Sherman Tree & Congress Trail",
+    "dayNumber": 5,
+    "priority": 1,
+    "duration": 2.25,
+    "location": "General Sherman Tree, Sequoia National Park",
+    "coordinates": [36.5817, -118.7514],
+    "description": "Stand beside the General Sherman Tree (the largest tree on Earth by volume), then continue onto the Congress Trail loop through dense clusters of giant sequoias named the Senate and House.",
+    "details": {
+      "Distance": "2.9 miles loop (incl. Congress Trail)",
+      "Difficulty": "Easy / Moderate",
+      "Elevation Gain": "450 ft",
+      "Shoe Recommendation": "Hiking shoes"
+    }
+  },
+  {
+    "id": "ca-d5-3",
+    "type": "activity",
+    "title": "Moro Rock & Tunnel Log",
+    "dayNumber": 5,
+    "duration": 1.25,
+    "location": "Moro Rock, Sequoia National Park",
+    "coordinates": [36.5469, -118.7656],
+    "description": "Climb 350+ stone steps carved into a granite dome for sweeping 360-degree views across the Great Western Divide and Central Valley, then drive through the famous fallen Tunnel Log.",
+    "details": {
+      "Distance": "0.5 miles RT",
+      "Difficulty": "Moderate (steep stairs)",
+      "Elevation Gain": "300 ft",
+      "Tip": "Bypass road available next to Tunnel Log for taller vehicles"
+    }
+  },
+  {
+    "id": "ca-d5-4",
+    "type": "activity",
+    "title": "Crescent Meadow Loop",
+    "dayNumber": 5,
+    "duration": 1.25,
+    "location": "Crescent Meadow, Sequoia National Park",
+    "coordinates": [36.5546, -118.7487],
+    "description": "Nicknamed the 'Gem of the Sierra' by John Muir — a peaceful 1.8-mile loop skirting a vibrant wildflower meadow ringed by giant sequoias. One of the best spots in the park to spot black bears safely from a distance.",
+    "details": {
+      "Distance": "1.8 miles loop",
+      "Difficulty": "Easy",
+      "Wildlife": "Black bears, mule deer, marmots"
+    }
+  },
+  {
+    "id": "ca-d5-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Crystal Cave Guided Tour",
+    "dayNumber": 5,
+    "duration": 2.5,
+    "location": "Crystal Cave, Sequoia National Park",
+    "coordinates": [36.5897, -118.8266],
+    "description": "Ornate marble cavern tour in Sequoia. Check seasonal opening status and reserve tickets well in advance — sells out quickly in summer.",
+    "details": {
+      "Permit Required": "Advance tour ticket required",
+      "Tip": "Verify seasonal opening with Sequoia Parks Conservancy"
+    }
+  },
+  {
+    "id": "ca-d5-5",
+    "type": "driving",
+    "title": "Return Drive to Three Rivers",
+    "dayNumber": 5,
+    "duration": 1,
+    "address": "40820 Sierra Dr, Three Rivers, CA 93271",
+    "coordinates": [36.4259, -118.9146],
+    "description": "Head back down the Generals Highway to your hotel or cabin in Three Rivers for dinner by the Kaweah River."
+  },
+  {
+    "id": "ca-d6-1",
+    "type": "driving",
+    "title": "Drive Generals Hwy to Kings Canyon (Grant Grove)",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "duration": 1.75,
+    "location": "General Grant Grove, Kings Canyon",
+    "coordinates": [36.7482, -118.9712],
+    "description": "Check out of Three Rivers and drive north through Sequoia along the Generals Highway into Kings Canyon's Grant Grove area — no backtracking needed on the way to Fresno!"
+  },
+  {
+    "id": "ca-d6-2",
+    "type": "activity",
+    "title": "General Grant Tree Trail",
+    "dayNumber": 6,
+    "priority": 1,
+    "duration": 0.75,
+    "location": "General Grant Grove",
+    "coordinates": [36.7482, -118.9712],
+    "description": "Easy paved loop to see the General Grant Tree (the world's second-largest giant sequoia) and the walk-through Fallen Monarch log.",
+    "details": {
+      "Distance": "0.3 miles loop",
+      "Difficulty": "Easy (paved)"
+    }
+  },
+  {
+    "id": "ca-d6-3",
+    "type": "activity",
+    "title": "Panoramic Point Overlook",
+    "dayNumber": 6,
+    "priority": 1,
+    "duration": 1,
+    "location": "Panoramic Point Trailhead, Grant Grove",
+    "coordinates": [36.7586, -118.9437],
+    "description": "Short walk to a sweeping vista over Hume Lake, the deep Kings Canyon drainage, and the jagged peaks of the Sierra crest.",
+    "details": {
+      "Distance": "0.5 miles RT",
+      "Difficulty": "Easy"
+    }
+  },
+  {
+    "id": "ca-d6-4",
+    "type": "activity",
+    "title": "Hume Lake Shoreline Stop",
+    "dayNumber": 6,
+    "duration": 1.25,
+    "location": "Hume Lake, Sequoia National Forest",
+    "coordinates": [36.7885, -118.9056],
+    "description": "Relax by the alpine lake just outside Grant Grove — skip rocks, walk part of the shoreline loop, or grab ice cream before the drive down to Fresno."
+  },
+  {
+    "id": "ca-d6-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Kings Canyon Scenic Byway & Zumwalt Meadow",
+    "dayNumber": 6,
+    "duration": 4,
+    "location": "Zumwalt Meadow, Cedar Grove",
+    "coordinates": [36.7895, -118.5906],
+    "description": "If you add an extra day or have a very late flight, continue down Hwy 180 past Grizzly Falls and Roaring River Falls to Zumwalt Meadow (1.5 mi loop) deep inside the glacial canyon. Add ~3 hrs round-trip driving from Grant Grove.",
+    "details": {
+      "Distance": "1.5 miles loop",
+      "Tip": "Verify seasonal Hwy 180 opening past Hume Lake"
+    }
+  },
+  {
+    "id": "ca-d6-alt-2",
+    "skip": true,
+    "type": "activity",
+    "title": "Boyden Cavern Guided Tour",
+    "dayNumber": 6,
+    "duration": 1.5,
+    "location": "Boyden Cavern, Hwy 180",
+    "coordinates": [36.8172, -118.8037],
+    "description": "45-minute guided walking tour inside a cool marble cave tucked beneath the Kings Gate cliffs (best paired with the Scenic Byway alternate).",
+    "details": {
+      "Duration": "45 min tour (+ short steep walk up)",
+      "Tip": "Bring a light layer — cave stays ~55°F year-round"
+    }
+  },
+  {
+    "id": "ca-d6-5",
+    "type": "driving",
+    "title": "Drive to Fresno (FAT) for Flight Home",
+    "dayNumber": 6,
+    "startTime": "15:00",
+    "duration": 1.5,
+    "location": "Fresno Yosemite International Airport (FAT)",
+    "coordinates": [36.7762, -119.7181],
+    "description": "Head straight west out Hwy 180 from Grant Grove (~1.25–1.5 hrs, no backtracking through Three Rivers) to drop off the rental car at Fresno Yosemite International Airport."
+  }
+]

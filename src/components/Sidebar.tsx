@@ -7,7 +7,9 @@ import { createPortal } from 'react-dom';
 interface Props {
   activeTab: string;
   setActiveTab: (tab: string) => void;
+  vacations: Vacation[];
   vacation: Vacation | null;
+  onSelectVacation: (id: string) => void;
   eventsCount: number;
   diningCount: number;
   packingList: PackingItem[];
@@ -17,7 +19,9 @@ interface Props {
 export default function Sidebar({
   activeTab,
   setActiveTab,
+  vacations,
   vacation,
+  onSelectVacation,
   eventsCount,
   diningCount,
   packingList,
@@ -52,11 +56,26 @@ export default function Sidebar({
       {/* Title */}
       <div className="p-5 border-b border-slate-100 dark:border-slate-700/50 bg-slate-50/50 dark:bg-slate-850/50">
         <span className="text-[10px] font-semibold uppercase tracking-wider text-blue-500">Trip Navigator</span>
-        <h2 className="text-lg font-bold text-slate-900 dark:text-white line-clamp-2 mt-1 leading-snug">
-          {vacation?.title || 'Vacation'}
-        </h2>
+        {vacations.length > 1 ? (
+          <select
+            aria-label="Select vacation"
+            value={vacation?.id || ''}
+            onChange={(e) => onSelectVacation(e.target.value)}
+            className="w-full mt-2 px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/40 focus:border-blue-500 cursor-pointer transition-colors"
+          >
+            {vacations.map((v) => (
+              <option key={v.id} value={v.id}>
+                {v.title}
+              </option>
+            ))}
+          </select>
+        ) : (
+          <h2 className="text-lg font-bold text-slate-900 dark:text-white line-clamp-2 mt-1 leading-snug">
+            {vacation?.title || 'Vacation'}
+          </h2>
+        )}
         {vacation?.description && (
-          <p className="text-[11px] text-slate-400 dark:text-slate-500 mt-1 line-clamp-1">
+          <p className="text-[11px] text-slate-400 dark:text-slate-500 mt-1.5 line-clamp-2">
             {vacation.description}
           </p>
         )}
@@ -130,7 +149,7 @@ export default function Sidebar({
           <div className="bg-white dark:bg-slate-800 rounded-2xl p-6 max-w-sm w-full shadow-xl border border-slate-200 dark:border-slate-700 animate-in zoom-in-95 duration-200">
             <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50 mb-2">Clear Local Data</h2>
             <p className="text-slate-500 dark:text-slate-400 mb-6 text-sm leading-relaxed">
-              Are you sure you want to clear all local data? This will reset your packing checklist and completed items.
+              Are you sure you want to clear all local data for {vacation?.title || 'this vacation'}? This will reset its packing checklist, confirmations, notes, and completed items.
             </p>
             <div className="flex justify-end gap-3">
               <button
