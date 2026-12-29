@@ -1,0 +1,28 @@
+[
+  {
+    "id": "fl-lodging-1",
+    "title": "Baker's Cay Resort Key Largo (Curio Collection)",
+    "dayNumber": 1,
+    "nights": 3,
+    "freeBreakfast": false,
+    "earliestStart": "16:00",
+    "latestStart": "22:00",
+    "location": "Baker's Cay Resort Key Largo",
+    "address": "97000 Overseas Hwy, Key Largo, FL 33037",
+    "coordinates": [25.0664, -80.4719],
+    "description": "Oceanfront base for the first 3 nights — calm, shallow private sandy beach coves, two heated pools, complimentary kayaks/paddleboards, nature trails, and Florida Bay sunsets. Alternatives: Islander Resort (Islamorada) or Playa Largo Resort (Key Largo)."
+  },
+  {
+    "id": "fl-lodging-2",
+    "title": "Doral / West Miami Suite Hotel (Homewood Suites)",
+    "dayNumber": 4,
+    "nights": 2,
+    "freeBreakfast": true,
+    "earliestStart": "15:00",
+    "latestStart": "22:00",
+    "location": "Homewood Suites by Hilton Miami Dolphin Mall",
+    "address": "1695 NW 111th Ave, Miami, FL 33172",
+    "coordinates": [25.7792, -80.3785],
+    "description": "Budget-friendly, family-oriented base right off the Turnpike & US-41 (Tamiami Trail) — free breakfast, suites, pool, ~20–35 min to Coopertown Airboats and Shark Valley, close to prime peacock bass canals, and ~15–20 min to MIA. Similar alternative area: Kendall."
+  }
+]

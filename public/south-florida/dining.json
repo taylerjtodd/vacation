@@ -1,0 +1,146 @@
+[
+  {
+    "id": "fl-dining-d1-lunch",
+    "type": "dining",
+    "title": "Lunch Stop — Alabama Jack's (Optional Detour)",
+    "dayNumber": 1,
+    "startTime": "12:15",
+    "duration": 1,
+    "location": "Alabama Jack's (Card Sound Rd)",
+    "address": "58000 Card Sound Rd, Key Largo, FL 33030",
+    "coordinates": [25.2913, -80.3788],
+    "description": "Iconic open-air waterfront shack along the scenic Card Sound Road route into Key Largo — famous for conch fritters, fish baskets, and laid-back Old Florida vibes.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Casual Seafood / Conch Fritters",
+      "Reservation": "Not Required"
+    }
+  },
+  {
+    "id": "fl-dining-d1-dinner",
+    "type": "dining",
+    "title": "Dinner — Dry Rocks (On-Site Beachside)",
+    "dayNumber": 1,
+    "startTime": "18:30",
+    "duration": 1.25,
+    "location": "Dry Rocks — Baker's Cay Resort",
+    "address": "97000 Overseas Hwy, Key Largo, FL 33037",
+    "coordinates": [25.0664, -80.4719],
+    "description": "No need to drive anywhere on arrival night — casual tacos, seafood, and tropical drinks right on the sand while watching the sunset.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Coastal / Tacos & Seafood",
+      "Reservation": "Not Required"
+    }
+  },
+  {
+    "id": "fl-dining-d2-dinner",
+    "type": "dining",
+    "title": "Dinner — The Fish House",
+    "dayNumber": 2,
+    "startTime": "18:30",
+    "duration": 1.5,
+    "location": "The Fish House (Key Largo)",
+    "address": "102401 Overseas Hwy, Key Largo, FL 33037",
+    "coordinates": [25.1242, -80.4130],
+    "description": "Beloved Key Largo seafood institution serving super-fresh local catch (mahi, snapper, grouper — try it Matecumbe style!) plus a casual market right next door.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Fresh Local Seafood",
+      "Reservation": "Recommended (gets busy)"
+    }
+  },
+  {
+    "id": "fl-dining-d3-lunch",
+    "type": "dining",
+    "title": "Lunch — Hungry Tarpon Restaurant (at Robbie's)",
+    "dayNumber": 3,
+    "startTime": "12:00",
+    "duration": 1.25,
+    "location": "Robbie's of Islamorada",
+    "address": "77522 Overseas Hwy, Islamorada, FL 33036",
+    "coordinates": [24.8821, -80.6911],
+    "description": "Right on the dock next to the tarpon feeding pier — super relaxed island atmosphere with fish tacos, mahi sandwiches, and bay views.",
+    "details": {
+      "Meal": "Lunch",
+      "Cuisine": "Casual Waterfront Seafood"
+    }
+  },
+  {
+    "id": "fl-dining-d3-dinner",
+    "type": "dining",
+    "title": "Dinner — Mrs. Mac's Kitchen",
+    "dayNumber": 3,
+    "startTime": "18:30",
+    "duration": 1.25,
+    "location": "Mrs. Mac's Kitchen (Key Largo)",
+    "address": "99336 Overseas Hwy, Key Largo, FL 33037",
+    "coordinates": [25.0920, -80.4440],
+    "description": "Quirky, license-plate-covered Key Largo landmark loved by families for casual comfort food, fried shrimp, fish sandwiches, and standout homemade Key Lime Pie.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Seafood & Casual American",
+      "Known For": "Key Lime Pie & Local Vibe",
+      "Reservation": "Not Required"
+    }
+  },
+  {
+    "id": "fl-dining-d4-lunch",
+    "type": "dining",
+    "title": "Lunch / Shakes — Robert Is Here Fruit Stand",
+    "dayNumber": 4,
+    "startTime": "12:15",
+    "duration": 1,
+    "location": "Robert Is Here (Homestead)",
+    "address": "19200 SW 344th St, Homestead, FL 33034",
+    "coordinates": [25.4475, -80.5019],
+    "description": "Famous roadside tropical fruit stand right outside the Everglades entrance — grab fresh-cut mango/exotic fruit, legendary key lime or strawberry-mango milkshakes, and visit the small animal farm in back on your drive up to Doral.",
+    "details": {
+      "Meal": "Lunch / Snack",
+      "Known For": "Tropical Fruit Milkshakes & Fresh Produce"
+    }
+  },
+  {
+    "id": "fl-dining-d4-dinner",
+    "type": "dining",
+    "title": "Dinner — Downtown Doral (Bocas Grill or Anthony's)",
+    "dayNumber": 4,
+    "startTime": "18:30",
+    "duration": 1.5,
+    "location": "Downtown Doral, FL",
+    "coordinates": [25.8195, -80.3553],
+    "description": "Great walkable family area — try Bocas Grill for generous Latin comfort food and giant milkshakes, Chifa Du Kang for Peruvian-Chinese family platters, or Anthony's Coal Fired Pizza.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Latin / Pizza / Family Casual",
+      "Tip": "Nice outdoor plaza for kids to stretch legs after dinner"
+    }
+  },
+  {
+    "id": "fl-dining-d5-lunch",
+    "type": "dining",
+    "title": "Lunch — Coopertown Restaurant (or Packed Picnic)",
+    "dayNumber": 5,
+    "startTime": "12:00",
+    "duration": 0.75,
+    "location": "Coopertown Airboats (Tamiami Trail)",
+    "address": "22700 SW 8th St, Miami, FL 33194",
+    "coordinates": [25.7608, -80.5613],
+    "description": "Grab a quick Old Florida lunch right at Coopertown (burgers, fish sandwiches, or try fried gator tail!) between Shark Valley and your airboat ride — or bring a packed picnic."
+  },
+  {
+    "id": "fl-dining-d5-dinner",
+    "type": "dining",
+    "title": "Dinner — Francisca Charcoal Chicken (or Miller's Ale House)",
+    "dayNumber": 5,
+    "startTime": "18:30",
+    "duration": 1.25,
+    "location": "Doral, FL",
+    "coordinates": [25.8195, -80.3553],
+    "description": "Easy post-fishing family dinner in Doral — smoky Latin rotisserie chicken & grilled meat platters at Francisca, or no-fuss burgers/pub fare at Miller's Ale House.",
+    "details": {
+      "Meal": "Dinner",
+      "Cuisine": "Latin Grill / American Casual"
+    }
+  }
+]

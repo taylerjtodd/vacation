@@ -1,0 +1,289 @@
+[
+  {
+    "id": "fl-d1-1",
+    "type": "driving",
+    "title": "Fly into Miami (MIA) & Drive to Key Largo",
+    "dayNumber": 1,
+    "startTime": "11:00",
+    "duration": 1.5,
+    "address": "97000 Overseas Hwy, Key Largo, FL 33037",
+    "coordinates": [25.0664, -80.4719],
+    "description": "Fly into Miami (MIA, ~1 hr 15 min) or Fort Lauderdale (FLL, ~1 hr 45 min), grab your rental car, and cruise south to Key Largo. Take Card Sound Rd (slight scenic detour) if you want to stop at Alabama Jack's on the way!",
+    "details": {
+      "Suggested Gateways": "MIA (closest) or FLL",
+      "Note": "Stop at a grocery store near Homestead for drinks & snacks before crossing into the Keys"
+    }
+  },
+  {
+    "id": "fl-d1-2",
+    "type": "activity",
+    "title": "Unwind at the Beach Cove & Pool",
+    "dayNumber": 1,
+    "startTime": "16:00",
+    "duration": 2,
+    "location": "Baker's Cay Resort Key Largo",
+    "coordinates": [25.0664, -80.4719],
+    "description": "Ease into vacation mode — wade in the calm, shallow sandy coves, lounge by the heated pools, and catch your first Florida Bay sunset."
+  },
+  {
+    "id": "fl-d2-1",
+    "type": "driving",
+    "title": "Drive to Biscayne NP (Dante Fascell Visitor Center)",
+    "dayNumber": 2,
+    "startTime": "08:00",
+    "duration": 0.75,
+    "address": "9700 SW 328th St, Homestead, FL 33033",
+    "coordinates": [25.4900, -80.3347],
+    "description": "Easy ~45-minute drive north to Convoy Point, the mainland departure hub for Biscayne National Park boat tours."
+  },
+  {
+    "id": "fl-d2-2",
+    "type": "activity",
+    "title": "Biscayne National Park Boat Tour",
+    "dayNumber": 2,
+    "priority": 1,
+    "duration": 3.5,
+    "location": "Biscayne National Park Institute — Convoy Point",
+    "address": "9700 SW 328th St, Homestead, FL 33033",
+    "coordinates": [25.4900, -80.3347],
+    "description": "95% of Biscayne is underwater! Book a half-day tour through the Biscayne National Park Institute — either the relaxed Heritage of Biscayne Cruise (island stop at Boca Chita or Elliott Key) or the Snorkel Experience over shallow coral patch reefs/mangroves.",
+    "details": {
+      "Duration": "~3.5 hours",
+      "Reservation": "Required — book ahead online",
+      "Tip": "Bring reef-safe sunscreen, towel, and light windbreaker for the boat ride"
+    }
+  },
+  {
+    "id": "fl-d2-3",
+    "type": "activity",
+    "title": "Relaxed Ocean & Kayak Afternoon",
+    "dayNumber": 2,
+    "startTime": "14:00",
+    "duration": 3.5,
+    "location": "Baker's Cay Resort Key Largo",
+    "coordinates": [25.0664, -80.4719],
+    "description": "Head back to Key Largo for zero-schedule downtime — borrow kayaks or paddleboards from the beach, swim in the heated pools, or read in a hammock."
+  },
+  {
+    "id": "fl-d3-1",
+    "type": "driving",
+    "title": "Scenic Upper Keys Drive to Islamorada",
+    "dayNumber": 3,
+    "startTime": "09:30",
+    "duration": 0.5,
+    "location": "Overseas Highway (US-1) South to Islamorada",
+    "coordinates": [24.8821, -80.6911],
+    "description": "Leisurely ~25-minute cruise down the Overseas Highway with turquoise water on both sides — a relaxed taste of the Florida Keys without hours in the car."
+  },
+  {
+    "id": "fl-d3-2",
+    "type": "activity",
+    "title": "Robbie's of Islamorada (Tarpon Feeding & Dock)",
+    "dayNumber": 3,
+    "priority": 1,
+    "duration": 2.5,
+    "location": "Robbie's of Islamorada (MM 77.5)",
+    "address": "77522 Overseas Hwy, Islamorada, FL 33036",
+    "coordinates": [24.8821, -80.6911],
+    "description": "Classic family Keys stop! Buy a bucket of bait fish and hand-feed giant wild tarpon rolling right beside the dock (watch out for sneaky pelicans!), browse local artisan booths, and grab lunch by the water.",
+    "details": {
+      "Activity": "Tarpon feeding, waterfront shops & casual lunch",
+      "Tip": "Arrive mid-morning for calmer crowds"
+    }
+  },
+  {
+    "id": "fl-d3-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Extended Drive: Seven Mile Bridge & Bahia Honda State Park",
+    "dayNumber": 3,
+    "duration": 4.5,
+    "location": "Bahia Honda State Park (MM 37)",
+    "coordinates": [24.6632, -81.2624],
+    "description": "Optional longer Keys drive — continue ~1 hr past Islamorada across the Seven Mile Bridge to Bahia Honda State Park for one of the best white-sand beaches in the Keys.",
+    "details": {
+      "Drive Time": "~1.5 hrs each way from Key Largo",
+      "Highlight": "Seven Mile Bridge & historic rail bridge overlook"
+    }
+  },
+  {
+    "id": "fl-d3-3",
+    "type": "activity",
+    "title": "Ocean Cove, Pool & Final Keys Sunset",
+    "dayNumber": 3,
+    "startTime": "14:00",
+    "duration": 4.5,
+    "location": "Baker's Cay Resort Key Largo",
+    "coordinates": [25.0664, -80.4719],
+    "description": "Spend a wide-open, lazy afternoon back at Baker's Cay — sandy coves, heated pools, paddleboards, hammocks, and your last Florida Bay sunset."
+  },
+  {
+    "id": "fl-d3-alt-2",
+    "skip": true,
+    "type": "activity",
+    "title": "John Pennekamp Coral Reef State Park",
+    "dayNumber": 3,
+    "duration": 3,
+    "location": "John Pennekamp State Park, Key Largo",
+    "coordinates": [25.1282, -80.4090],
+    "description": "Just ~10 minutes up the highway in Key Largo if you want a glass-bottom boat tour, snorkeling over the reef, or mangrove kayaking.",
+    "details": {
+      "Distance from Resort": "~10 min drive",
+      "Options": "Glass-bottom boat, snorkel tour, mangrove kayak"
+    }
+  },
+  {
+    "id": "fl-d4-1",
+    "type": "driving",
+    "title": "Check Out & Drive to Everglades Main Entrance",
+    "dayNumber": 4,
+    "startTime": "09:00",
+    "duration": 1,
+    "location": "Royal Palm Visitor Center, Everglades National Park",
+    "coordinates": [25.3819, -80.6096],
+    "description": "Leave Key Largo heading north — Homestead and the main Everglades entrance sit right on the way to Doral, so there's no wasted backtracking."
+  },
+  {
+    "id": "fl-d4-2",
+    "type": "activity",
+    "title": "Everglades NP — Anhinga Trail & Gumbo Limbo",
+    "dayNumber": 4,
+    "priority": 1,
+    "duration": 2,
+    "location": "Royal Palm Visitor Center, Everglades National Park",
+    "coordinates": [25.3819, -80.6096],
+    "description": "Stop at the Ernest F. Coe Visitor Center on the way in, then stroll the flat, paved/boardwalk Anhinga Trail (0.8 mi) — in March's dry season, alligators, turtles, and wading birds pack right along the water's edge. Add the shaded Gumbo Limbo hammock loop (0.4 mi) if you'd like.",
+    "details": {
+      "Distance": "0.8 mi (Anhinga) + 0.4 mi (Gumbo Limbo)",
+      "Difficulty": "Easy (paved & boardwalk)",
+      "Wildlife": "Alligators, anhingas, herons, softshell turtles"
+    }
+  },
+  {
+    "id": "fl-d4-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Homestead Canal Fishing Stop (C-111 / L-31W)",
+    "dayNumber": 4,
+    "duration": 2,
+    "location": "C-111 / L-31W Canals (Homestead area)",
+    "coordinates": [25.4058, -80.5446],
+    "description": "Bonus shore-fishing stop on the way past Homestead if you want to wet a line early near the Everglades edge (FL Nonresident Freshwater License required for 16+; no live/dead finfish bait inside park boundaries)."
+  },
+  {
+    "id": "fl-d4-3",
+    "type": "driving",
+    "title": "Continue North to Doral Hotel",
+    "dayNumber": 4,
+    "startTime": "13:30",
+    "duration": 1,
+    "address": "1695 NW 111th Ave, Miami, FL 33172",
+    "coordinates": [25.7792, -80.3785],
+    "description": "Straight ~1-hour drive north on the Turnpike / Krome Ave to check into Homewood Suites near Doral/Sweetwater — right beside US-41 for tomorrow's unhurried Everglades day."
+  },
+  {
+    "id": "fl-d4-4",
+    "type": "activity",
+    "title": "Pool Hangout & Unwind",
+    "dayNumber": 4,
+    "duration": 2,
+    "location": "Homewood Suites Miami Dolphin Mall",
+    "coordinates": [25.7792, -80.3785],
+    "description": "Easy late afternoon settling in, relaxing at the pool, and grabbing a casual family dinner in Downtown Doral or nearby."
+  },
+  {
+    "id": "fl-d5-1",
+    "type": "driving",
+    "title": "Drive West on Tamiami Trail to Shark Valley",
+    "dayNumber": 5,
+    "startTime": "08:30",
+    "duration": 0.6,
+    "location": "Shark Valley Visitor Center (Tamiami Trail)",
+    "coordinates": [25.7568, -80.7654],
+    "description": "Short ~35-minute drive straight west down US-41 from Doral — much easier than coming from Key Largo!"
+  },
+  {
+    "id": "fl-d5-2",
+    "type": "activity",
+    "title": "Shark Valley Tram or Bike Loop",
+    "dayNumber": 5,
+    "priority": 1,
+    "duration": 2.75,
+    "location": "Shark Valley Visitor Center (Tamiami Trail)",
+    "coordinates": [25.7568, -80.7654],
+    "description": "15-mile paved loop through the sawgrass prairie with a 65-ft observation tower. Rent bikes (or ride the 2-hour open-air tram for a lower-effort option!). With morning start from Doral, there's zero rush — bring lots of water and sun protection since there's very little shade.",
+    "details": {
+      "Distance": "15 miles loop (bike or 2-hr tram)",
+      "Difficulty": "Easy (tram) / Moderate (bike)",
+      "Tip": "For a shorter ride, bike 2–3 miles out and turn back"
+    }
+  },
+  {
+    "id": "fl-d5-3",
+    "type": "activity",
+    "title": "Everglades Airboat Ride (Coopertown Airboats)",
+    "dayNumber": 5,
+    "priority": 1,
+    "startTime": "13:00",
+    "duration": 1.25,
+    "location": "Coopertown Airboats (Tamiami Trail)",
+    "address": "22700 SW 8th St, Miami, FL 33194",
+    "coordinates": [25.7608, -80.5613],
+    "description": "Only ~15–20 minutes east on US-41 from Shark Valley on your way back toward Doral! Enjoy a ~35–40 min guided airboat ride inside official Everglades NP boundaries (ear protection provided). Other NPS-authorized options on US-41: Everglades Safari Park & Gator Park.",
+    "details": {
+      "Tour Length": "~35–40 min on the water",
+      "Authorized Alternatives": "Everglades Safari Park or Gator Park",
+      "Tip": "Keep hats strapped down and valuables tucked away"
+    }
+  },
+  {
+    "id": "fl-d5-4",
+    "type": "activity",
+    "title": "Freshwater Canal Fishing (Peacock & Largemouth Bass)",
+    "dayNumber": 5,
+    "priority": 1,
+    "startTime": "15:30",
+    "duration": 2.5,
+    "location": "Doral / West Miami Freshwater Canals",
+    "coordinates": [25.8195, -80.3553],
+    "description": "Late-afternoon golden hour fishing right around Doral/West Miami's famous urban canal network — prime habitat for aggressive butterfly peacock bass, largemouth bass, and oscars!",
+    "details": {
+      "Permit Required": "Yes (FL Nonresident Freshwater License, 16+)",
+      "License Cost": "$17 (3-day) or $30 (7-day) at GoOutdoorsFlorida.com",
+      "Peacock Bass Limit": "2/day (only 1 may be 17\"+)"
+    }
+  },
+  {
+    "id": "fl-d5-alt-1",
+    "skip": true,
+    "type": "activity",
+    "title": "Guided Half-Day Peacock Bass Charter",
+    "dayNumber": 5,
+    "duration": 4,
+    "location": "Miami-Dade / Tamiami Canal System",
+    "coordinates": [25.7617, -80.3800],
+    "description": "Skip flying with tackle by booking a local boat guide — includes rods, lures/live shiners, and direct access to top peacock bass waters in West Miami/Doral."
+  },
+  {
+    "id": "fl-d6-1",
+    "type": "activity",
+    "title": "Easy Breakfast, Pool or Quick Morning Cast",
+    "dayNumber": 6,
+    "startTime": "08:30",
+    "duration": 2,
+    "location": "Homewood Suites Miami Dolphin Mall",
+    "coordinates": [25.7792, -80.3785],
+    "description": "Zero-stress departure morning — free hotel breakfast, pack up leisurely, and squeeze in one last quick canal cast or pool dip before heading to the airport."
+  },
+  {
+    "id": "fl-d6-2",
+    "type": "driving",
+    "title": "Drive to Miami (MIA) for Flight Home",
+    "dayNumber": 6,
+    "startTime": "11:00",
+    "duration": 0.5,
+    "location": "Miami International Airport (MIA)",
+    "coordinates": [25.7959, -80.2870],
+    "description": "Quick ~15–20 minute drive straight east to drop off the rental car at Miami International Airport (allow ~45 min if departing from FLL)."
+  }
+]
