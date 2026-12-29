@@ -20,6 +20,10 @@ function App() {
     vacations,
     currentVacation,
     selectVacation,
+    showArchived,
+    toggleShowArchived,
+    hasFutureVacations,
+    viewFuturePlans,
     events,
     diningOptions,
     packingList,
@@ -72,6 +76,8 @@ function App() {
                 vacations={vacations}
                 vacation={currentVacation}
                 onSelectVacation={selectVacation}
+                showArchived={showArchived}
+                onToggleShowArchived={toggleShowArchived}
                 eventsCount={events.length}
                 diningCount={diningOptions.length}
                 packingList={packingList}
@@ -85,6 +91,8 @@ function App() {
               <Header
                 vacation={currentVacation}
                 onOpenMenu={() => setIsNavOpen(true)}
+                hasFutureVacations={hasFutureVacations}
+                onViewFuturePlans={viewFuturePlans}
               />
 
               {/* Render Active Tab content */}
@@ -125,6 +133,8 @@ function App() {
             vacations={vacations}
             vacation={currentVacation}
             onSelectVacation={selectVacation}
+            showArchived={showArchived}
+            onToggleShowArchived={toggleShowArchived}
             eventsCount={events.length}
             diningCount={diningOptions.length}
             packingList={packingList}

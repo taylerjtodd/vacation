@@ -40,9 +40,12 @@ Append an entry matching `Vacation` in `src/types.ts`:
   "title": "Destination Title",
   "description": "Concise summary including trip length, season/dates, travel mode (road trip vs. fly-and-drive), and lodging strategy.",
   "startDate": "YYYY-MM-DD",
-  "folderName": "trip-slug"
+  "folderName": "trip-slug",
+  "status": "planning"
 }
 ```
+
+Use `status` to classify each trip: `"planning"` for potential trips still being considered, `"active"` for confirmed/upcoming trips (default if omitted), and `"archived"` for past trips kept for reference.
 
 ### 2. `events.json`
 

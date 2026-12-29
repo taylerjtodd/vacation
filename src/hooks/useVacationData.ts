@@ -1,6 +1,16 @@
 import { useState, useEffect } from 'react';
 import { parse, addMinutes, format, isBefore } from 'date-fns';
 import { Vacation, VacationEvent, PackingItem, PackingData } from '../types';
+import { getVacationStatus, isArchivedVacation } from '../utils/vacationStatus';
+
+function pickDefaultVacation(vacations: Vacation[]): Vacation | null {
+  if (vacations.length === 0) return null;
+  return (
+    vacations.find((v) => getVacationStatus(v) === 'active') ??
+    vacations.find((v) => getVacationStatus(v) === 'planning') ??
+    vacations[0]
+  );
+}
 
 const BASE_DATE = new Date(2000, 0, 1); // Arbitrary fixed date for time-only parsing
 
@@ -21,6 +31,7 @@ export function formatDisplayTime(time: string | undefined): string {
 export function useVacationData(setActiveTab: (tab: string) => void) {
   const [vacations, setVacations] = useState<Vacation[]>([]);
   const [currentVacation, setCurrentVacation] = useState<Vacation | null>(null);
+  const [showArchived, setShowArchived] = useState(false);
   const [events, setEvents] = useState<VacationEvent[]>([]);
   const [diningOptions, setDiningOptions] = useState<VacationEvent[]>([]);
   const [alternateEvents, setAlternateEvents] = useState<VacationEvent[]>([]);
@@ -38,8 +49,9 @@ export function useVacationData(setActiveTab: (tab: string) => void) {
         setVacations(data);
         if (data.length > 0) {
           const savedId = localStorage.getItem('selectedVacationId');
-          const initial = data.find(v => v.id === savedId) ?? data[0];
+          const initial = data.find(v => v.id === savedId) ?? pickDefaultVacation(data);
           setCurrentVacation(initial);
+          setShowArchived(isArchivedVacation(initial));
         } else {
           setLoading(false);
           setError('No vacations found.');
@@ -58,7 +70,36 @@ export function useVacationData(setActiveTab: (tab: string) => void) {
     localStorage.setItem('selectedVacationId', found.id);
     setError(null);
     setCurrentVacation(found);
+    if (isArchivedVacation(found)) {
+      setShowArchived(true);
+    }
   };
+
+  const toggleShowArchived = () => {
+    if (showArchived) {
+      if (isArchivedVacation(currentVacation)) {
+        const fallback = pickDefaultVacation(vacations);
+        if (!fallback || isArchivedVacation(fallback)) return;
+        localStorage.setItem('selectedVacationId', fallback.id);
+        setError(null);
+        setCurrentVacation(fallback);
+      }
+      setShowArchived(false);
+    } else {
+      setShowArchived(true);
+    }
+  };
+
+  const viewFuturePlans = () => {
+    const fallback = pickDefaultVacation(vacations);
+    if (!fallback || isArchivedVacation(fallback)) return;
+    localStorage.setItem('selectedVacationId', fallback.id);
+    setError(null);
+    setCurrentVacation(fallback);
+    setShowArchived(false);
+  };
+
+  const hasFutureVacations = vacations.some((v) => !isArchivedVacation(v));
 
   useEffect(() => {
     if (!currentVacation) return;
@@ -257,6 +298,10 @@ export function useVacationData(setActiveTab: (tab: string) => void) {
     vacations,
     currentVacation,
     selectVacation,
+    showArchived,
+    toggleShowArchived,
+    hasFutureVacations,
+    viewFuturePlans,
     events,
     diningOptions,
     packingList,

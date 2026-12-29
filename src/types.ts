@@ -1,9 +1,12 @@
+export type VacationStatus = 'active' | 'planning' | 'archived';
+
 export interface Vacation {
   id: string;
   title: string;
   description: string;
   startDate: string;
   folderName: string;
+  status?: VacationStatus;
 }
 
 export interface VacationEvent {
